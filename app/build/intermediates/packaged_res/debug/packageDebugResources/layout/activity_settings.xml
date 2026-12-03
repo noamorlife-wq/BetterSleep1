@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/soft_cream">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="24dp">
+        <ImageView android:layout_width="68dp" android:layout_height="68dp"
+            android:src="@drawable/bettersleep_logo" android:contentDescription="BetterSleep logo"
+            android:layout_marginBottom="12dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Settings &amp; connections" android:textSize="29sp"
+            android:fontFamily="serif" android:textColor="@color/soft_charcoal"
+            android:layout_marginBottom="18dp" />
+        <TextView android:id="@+id/accountStatus" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Local database"
+            android:textColor="@color/soft_charcoal" android:textSize="15sp"
+            android:padding="16dp" android:background="@drawable/card_surface"
+            android:lineSpacingExtra="5dp" android:layout_marginBottom="14dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="INTEGRATION STATUS" android:textSize="10sp"
+            android:letterSpacing="0.12" android:textColor="@color/mushroom_brown"
+            android:layout_marginBottom="8dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Health Connect
+Optional: grant permission to import sleep sessions from the last 30 days. Manual check-ins remain available.
+
+Room sensors
+Manual demo values only; no physical sensors are paired.
+
+Cloud sync
+Not configured. Sleep history remains on this device."
+            android:textSize="14sp" android:textColor="@color/soft_charcoal"
+            android:lineSpacingExtra="5dp" android:padding="16dp"
+            android:background="@drawable/card_surface" android:layout_marginBottom="16dp" />
+        <Button android:id="@+id/connectHealthButton" android:layout_width="match_parent"
+            android:layout_height="54dp" android:text="Connect Health Connect"
+            android:textAllCaps="false" android:backgroundTint="@color/accent_clay"
+            android:textColor="#171914" android:layout_marginBottom="10dp" />
+        <Button android:id="@+id/syncHealthButton" android:layout_width="match_parent"
+            android:layout_height="54dp" android:text="Sync now"
+            android:textAllCaps="false" android:backgroundTint="@color/warm_beige"
+            android:textColor="@color/soft_charcoal" android:layout_marginBottom="10dp" />
+        <Button android:id="@+id/disconnectHealthButton" android:layout_width="match_parent"
+            android:layout_height="54dp" android:text="Disconnect Health Connect"
+            android:textAllCaps="false" android:backgroundTint="@color/warm_beige"
+            android:textColor="@color/soft_charcoal" android:layout_marginBottom="10dp" />
+        <Button android:id="@+id/deleteHealthButton" android:layout_width="match_parent"
+            android:layout_height="54dp" android:text="Delete synced Health Connect data"
+            android:textAllCaps="false" android:backgroundTint="@color/warm_beige"
+            android:textColor="@color/soft_charcoal" android:layout_marginBottom="10dp" />
+        <Button android:id="@+id/databaseButton" android:layout_width="match_parent"
+            android:layout_height="54dp" android:text="View database records"
+            android:textAllCaps="false" android:backgroundTint="@color/accent_clay"
+            android:textColor="#171914" android:layout_marginBottom="10dp" />
+        <Button android:id="@+id/signOutButton" android:layout_width="match_parent"
+            android:layout_height="54dp" android:text="Sign out"
+            android:textAllCaps="false" android:backgroundTint="@color/warm_beige"
+            android:textColor="@color/soft_charcoal" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,144 @@
+package com.bettersleep.app;
+
+import android.content.Intent;
+import android.net.Uri;
+import android.os.Bundle;
+import android.widget.TextView;
+import android.widget.Toast;
+import android.app.AlertDialog;
+
+import androidx.activity.result.ActivityResultLauncher;
+import androidx.health.connect.client.PermissionController;
+
+import com.bettersleep.app.auth.SessionManager;
+import com.bettersleep.app.data.SleepHistoryStore;
+import com.bettersleep.app.health.HealthConnectBridge;
+import com.bettersleep.app.health.HealthConnectSync;
+
+import java.util.Collections;
+import java.util.Set;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
+
+public class SettingsActivity extends BaseAuthActivity {
+    private final ExecutorService executor = Executors.newSingleThreadExecutor();
+    private TextView status;
+    private ActivityResultLauncher<Set<String>> permissionLauncher;
+
+    @Override protected void onCreate(Bundle state) {
+        super.onCreate(state);
+        if (redirectIfSignedOut()) return;
+        setContentView(R.layout.activity_settings);
+        status = findViewById(R.id.accountStatus);
+        permissionLauncher = registerForActivityResult(
+                PermissionController.createRequestPermissionResultContract(), granted -> {
+                    HealthConnectSync.setPermissionSeen(this, true);
+                    boolean approved = granted != null && granted.contains(HealthConnectBridge.readPermission());
+                    HealthConnectSync.setConnected(this, approved);
+                    if (approved) {
+                        Toast.makeText(this, "Sleep access granted. Syncing recent sessions…", Toast.LENGTH_LONG).show();
+                        syncNow();
+                    } else {
+                        Toast.makeText(this, "No problem — manual sleep check-ins still work.", Toast.LENGTH_LONG).show();
+                        refreshStatus();
+                    }
+                });
+
+        findViewById(R.id.connectHealthButton).setOnClickListener(v -> connectHealthConnect());
+        findViewById(R.id.syncHealthButton).setOnClickListener(v -> syncNow());
+        findViewById(R.id.disconnectHealthButton).setOnClickListener(v -> disconnectHealthConnect());
+        findViewById(R.id.deleteHealthButton).setOnClickListener(v -> new AlertDialog.Builder(this)
+                .setTitle("Delete imported sleep records?")
+                .setMessage("This removes only Health Connect records already copied into BetterSleep for this local account. It does not delete anything from Health Connect.")
+                .setNegativeButton("Cancel", null)
+                .setPositiveButton("Delete", (dialog, which) -> {
+                    int deleted = SleepHistoryStore.deleteHealthConnectSessions(this);
+                    Toast.makeText(this, "Deleted " + deleted + " imported records.", Toast.LENGTH_LONG).show();
+                }).show());
+        findViewById(R.id.databaseButton).setOnClickListener(v -> startActivity(new Intent(this, DatabaseActivity.class)));
+        findViewById(R.id.signOutButton).setOnClickListener(v -> {
+            SessionManager.clear(this);
+            Intent intent = new Intent(this, LoginActivity.class);
+            intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
+            startActivity(intent);
+            finish();
+        });
+        refreshStatus();
+    }
+
+    @Override protected void onResume() { super.onResume(); refreshStatus(); }
+
+    private void connectHealthConnect() {
+        int sdkStatus = HealthConnectBridge.sdkStatus(this);
+        if (sdkStatus != HealthConnectBridge.STATUS_AVAILABLE) {
+            String message = sdkStatus == 2
+                    ? "Health Connect needs to be installed or updated before BetterSleep can read sleep sessions."
+                    : "Health Connect is not available on this device yet. You can continue using manual sleep check-ins.";
+            new AlertDialog.Builder(this).setTitle("Health Connect unavailable").setMessage(message)
+                    .setNegativeButton("Not now", null)
+                    .setPositiveButton("Open Play Store", (d, w) -> openHealthConnectStore()).show();
+            return;
+        }
+        new AlertDialog.Builder(this).setTitle("Connect Health Connect")
+                .setMessage("BetterSleep will read sleep sessions from the last 30 days and save summaries locally for this account. Sleep data is not uploaded to a server. You can revoke access or delete imported records in Settings.")
+                .setNegativeButton("Cancel", null)
+                .setPositiveButton("Continue", (d, w) -> permissionLauncher.launch(Collections.singleton(HealthConnectBridge.readPermission())))
+                .show();
+    }
+
+    private void openHealthConnectStore() {
+        Intent market = new Intent(Intent.ACTION_VIEW, Uri.parse("market://details?id=" + HealthConnectBridge.PROVIDER_PACKAGE));
+        try { startActivity(market); }
+        catch (Exception ignored) {
+            startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse("https://play.google.com/store/apps/details?id=" + HealthConnectBridge.PROVIDER_PACKAGE)));
+        }
+    }
+
+    private void syncNow() {
+        if (HealthConnectBridge.sdkStatus(this) != HealthConnectBridge.STATUS_AVAILABLE) {
+            Toast.makeText(this, "Health Connect is not available. Manual check-ins remain available.", Toast.LENGTH_LONG).show();
+            return;
+        }
+        status.setText("Checking permission and syncing recent sleep sessions…");
+        HealthConnectSync.sync(this, (count, error) -> runOnUiThread(() -> {
+            if (isFinishing() || isDestroyed()) return;
+            if (error != null) {
+                String message = error instanceof SecurityException
+                        ? "Sleep access is not granted. Choose Connect Health Connect to review permissions."
+                        : error.getMessage() == null ? "Could not sync right now." : error.getMessage();
+                Toast.makeText(this, message, Toast.LENGTH_LONG).show();
+            } else {
+                Toast.makeText(this, "Sync complete. " + count + " sessions processed.", Toast.LENGTH_LONG).show();
+            }
+            refreshStatus();
+        }));
+    }
+
+    private void disconnectHealthConnect() {
+        new AlertDialog.Builder(this).setTitle("Disconnect Health Connect?")
+                .setMessage("BetterSleep will revoke its Health Connect permissions. Imported records already saved locally will remain until you delete them separately.")
+                .setNegativeButton("Cancel", null)
+                .setPositiveButton("Disconnect", (d, w) -> executor.execute(() -> {
+                    try {
+                        HealthConnectBridge.revokePermissionsBlocking(getApplicationContext());
+                        HealthConnectSync.setConnected(this, false);
+                        runOnUiThread(() -> {
+                            Toast.makeText(this, "Health Connect disconnected.", Toast.LENGTH_LONG).show();
+                            refreshStatus();
+                        });
+                    } catch (Exception e) {
+                        runOnUiThread(() -> Toast.makeText(this, "Could not disconnect right now.", Toast.LENGTH_LONG).show());
+                    }
+                })).show();
+    }
+
+    private void refreshStatus() {
+        String connection;
+        int sdk = HealthConnectBridge.sdkStatus(this);
+        if (sdk != HealthConnectBridge.STATUS_AVAILABLE) connection = "Health Connect: unavailable or needs an update";
+        else connection = "Health Connect: " + (HealthConnectSync.isConnected(this) ? "connected (permission state will be rechecked before use)" : "not connected");
+        status.setText("Local account: " + (SessionManager.getUserId(this) > 0 ? SessionManager.getFullName(this) : "device-only / no signed-in account") +
+                "\nStorage: SQLite database on this device\n" + connection +
+                "\nRoom sensors: manual demo values\nCloud sync: not configured\n\nHealth data is stored locally only.");
+    }
+}

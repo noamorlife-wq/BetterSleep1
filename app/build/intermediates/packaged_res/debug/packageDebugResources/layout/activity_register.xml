@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/soft_cream" android:fillViewport="true"
+    android:fitsSystemWindows="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical" android:gravity="center_vertical" android:padding="24dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/register_title" android:textSize="28sp" android:fontFamily="serif"
+            android:textColor="@color/soft_charcoal" android:layout_marginBottom="20dp" />
+        <EditText android:id="@+id/nameField" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:minHeight="52dp"
+            android:hint="@string/hint_full_name" android:inputType="textPersonName"
+            android:autofillHints="name" android:singleLine="true"
+            android:textColor="@color/soft_charcoal" android:textColorHint="@color/taupe"
+            android:background="@drawable/auth_field" android:paddingStart="16dp"
+            android:paddingEnd="16dp" android:layout_marginBottom="12dp" />
+        <EditText android:id="@+id/emailField" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:minHeight="52dp"
+            android:hint="@string/hint_email" android:inputType="textEmailAddress"
+            android:autofillHints="emailAddress" android:singleLine="true"
+            android:textColor="@color/soft_charcoal" android:textColorHint="@color/taupe"
+            android:background="@drawable/auth_field" android:paddingStart="16dp"
+            android:paddingEnd="16dp" android:layout_marginBottom="12dp" />
+        <EditText android:id="@+id/passwordField" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:minHeight="52dp"
+            android:hint="@string/hint_password_new" android:inputType="textPassword"
+            android:autofillHints="newPassword" android:singleLine="true"
+            android:textColor="@color/soft_charcoal" android:textColorHint="@color/taupe"
+            android:background="@drawable/auth_field" android:paddingStart="16dp"
+            android:paddingEnd="16dp" android:layout_marginBottom="12dp" />
+        <EditText android:id="@+id/confirmField" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:minHeight="52dp"
+            android:hint="@string/hint_confirm_password" android:inputType="textPassword"
+            android:autofillHints="newPassword" android:singleLine="true"
+            android:textColor="@color/soft_charcoal" android:textColorHint="@color/taupe"
+            android:background="@drawable/auth_field" android:paddingStart="16dp"
+            android:paddingEnd="16dp" android:layout_marginBottom="18dp" />
+        <Button android:id="@+id/createButton" android:layout_width="match_parent"
+            android:layout_height="54dp" android:text="@string/action_create_account"
+            android:textAllCaps="false" android:backgroundTint="@color/accent_clay"
+            android:textColor="#171914" android:layout_marginBottom="10dp" />
+        <Button android:id="@+id/backButton" android:layout_width="match_parent"
+            android:layout_height="54dp" android:text="@string/action_back_to_sign_in"
+            android:textAllCaps="false" android:backgroundTint="@color/warm_beige"
+            android:textColor="@color/soft_charcoal" />
+    </LinearLayout>
+</ScrollView>

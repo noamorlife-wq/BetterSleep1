@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_back_to_sign_in">Back to sign in</string>
+    <string name="action_create_account">Create account</string>
+    <string name="action_create_local_account">Create a local account</string>
+    <string name="action_sign_in">Sign in</string>
+    <string name="app_name">BetterSleep</string>
+    <string name="brand_tagline">Your sleep, in context</string>
+    <string name="dashboard_title">A gentler night starts here.</string>
+    <string name="database_clear">Delete all local records</string>
+    <string name="database_title">Local database</string>
+    <string name="error_credentials">Email or password is incorrect</string>
+    <string name="error_email_invalid">Enter a valid email address</string>
+    <string name="error_email_taken">This email is already registered</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_name_empty">Enter your full name</string>
+    <string name="error_password_empty">Enter your password</string>
+    <string name="error_password_mismatch">Passwords do not match</string>
+    <string name="error_password_short">Use at least 6 characters</string>
+    <string name="error_register_failed">Could not create account. Check the details and try again.</string>
+    <string name="hint_confirm_password">Confirm password</string>
+    <string name="hint_email">Email address</string>
+    <string name="hint_full_name">Full name</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_password_new">Password (at least 6 characters)</string>
+    <string name="insights_title">Insights &amp; habits</string>
+    <string name="login_privacy_note">Your account and sleep history stay on this device. Passwords are stored as salted PBKDF2 hashes.</string>
+    <string name="login_subtitle">Sign in to your local sleep journal</string>
+    <string name="logo_description">BetterSleep logo</string>
+    <string name="register_title">Create your account</string>
+    <string name="room_environment">Your room &amp; environment</string>
+    <string name="score_disclaimer">This score is an educational estimate based on self-reported answers. It is not a medical measurement or diagnosis.</string>
+    <string name="sleep_checkin">Complete a sleep check-in</string>
+    <string name="sleep_history">Sleep history &amp; trends</string>
+</resources>

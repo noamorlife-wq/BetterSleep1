@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="20dp" android:background="@color/soft_cream">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Local database" android:textSize="30sp" android:fontFamily="serif"
+        android:textColor="@color/soft_charcoal" android:layout_marginBottom="12dp" />
+    <TextView android:id="@+id/databaseSummary" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:padding="16dp" android:background="@drawable/card_surface"
+        android:textColor="@color/soft_charcoal" android:textSize="14sp" android:lineSpacingExtra="4dp"
+        android:layout_marginBottom="12dp" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="ROWS IN sleep_sessions" android:textSize="10sp" android:letterSpacing="0.12"
+        android:textColor="@color/mushroom_brown" android:layout_marginBottom="8dp" />
+    <ListView android:id="@+id/databaseRecords" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1" android:divider="#334B514A"
+        android:dividerHeight="1dp" android:paddingBottom="8dp" />
+    <Button android:id="@+id/clearDatabaseButton" android:layout_width="match_parent"
+        android:layout_height="52dp" android:text="Delete all local records"
+        android:textAllCaps="false" android:backgroundTint="#583B3B" android:textColor="#FFFFFF"
+        android:layout_marginBottom="8dp" />
+    <Button android:id="@+id/databaseBackButton" android:layout_width="match_parent"
+        android:layout_height="52dp" android:text="Back" android:textAllCaps="false"
+        android:backgroundTint="@color/warm_beige" android:textColor="@color/soft_charcoal" />
+</LinearLayout>

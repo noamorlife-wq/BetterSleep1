@@ -1,0 +1,402 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:2:1-43:12
+INJECTED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:2:1-43:12
+INJECTED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:2:1-43:12
+INJECTED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:2:1-43:12
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\d6ac77b65fd3e387487fb41a05b1c892\transformed\material-1.12.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] C:\Users\Atid\.gradle\caches\9.6.0\transforms\0a995cfeac03a0576327e3116d8d9835\transformed\constraintlayout-2.2.1\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\a73353ba61e402ad297e83d6754b3342\transformed\appcompat-resources-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\e53373387174eddc22c7f449f74afb37\transformed\appcompat-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.health.connect:connect-client:1.1.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\3453f1efe0b64e753d449be468218dbd\transformed\connect-client-1.1.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc206128e0bb0fe0d5849f22b4233607\transformed\viewpager2-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\Atid\.gradle\caches\9.6.0\transforms\42407480a44bb2afd5475a2c25d5cd22\transformed\fragment-1.5.4\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.10.1] C:\Users\Atid\.gradle\caches\9.6.0\transforms\0b963c001a3a2da6de49a163d42c30b1\transformed\activity-1.10.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\cd52a7e91f5fdf40600c83936f27bfd6\transformed\emoji2-views-helper-1.3.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\1d464c9d6afc58060b88df3b4f1557a7\transformed\emoji2-1.3.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\5d927a0bbb09e3e301111b1a52d3e3c7\transformed\transition-1.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\7330221b23f06391184c682d0561205e\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\2577aba2e3e05fa270c776be1db2d6a1\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\3b4d23bbe69770e56c3865d996fa7b5b\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\Atid\.gradle\caches\9.6.0\transforms\efdd31f0f7dcde3b3f686ae675e05dc7\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\Atid\.gradle\caches\9.6.0\transforms\1468fe0d451aed06c73fe1cbdfda11dc\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Atid\.gradle\caches\9.6.0\transforms\c8bf5f9971fdbe09b76b1c21ba7bb90d\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\Atid\.gradle\caches\9.6.0\transforms\4b66514e29a45f1050f796d71eeca5f2\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\Atid\.gradle\caches\9.6.0\transforms\c7fbd0f06be5ee59f95e317665014a46\transformed\lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.13.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\33ce040023beea8c4d0ed69ff091b5a5\transformed\core-ktx-1.13.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\Atid\.gradle\caches\9.6.0\transforms\e4a4a752c785169fb4846ccc4ae2a935\transformed\drawerlayout-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\8389214d002ec66c375987c7148405bf\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\d715b5760a1a7accef9250a7cb3e0bc3\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\446e5ef5e4399536417ea1dbb1e8459c\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\c2bb96f8bf56fdf359def0af373c169b\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\6b1b78baef0a83ff59a4d9111ae1ba79\transformed\recyclerview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\0ec877ed486ca26bb29b8dbf5785c83d\transformed\customview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.13.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\dcfed9fd296cb190033eb6621701d42c\transformed\core-1.13.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\Atid\.gradle\caches\9.6.0\transforms\ae780df75ee5091d416441bae87cf6d7\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Atid\.gradle\caches\9.6.0\transforms\b4902746172aa2c1774e843803b5b3fb\transformed\savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\14264c2c94b3955c99e721cb7abbd262\transformed\core-viewtree-1.0.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\57b9b63f7c41252d62825113bf03d201\transformed\annotation-experimental-1.4.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\a4039b71c09f42ef7309ca26e356d4ed\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\1721bc1a4fcc4c284d98d96410a98b33\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Atid\.gradle\caches\9.6.0\transforms\a88ef213eedeae779ab98aab8e0eba98\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\b4a8284e39b487c912f5849221e18c6c\transformed\tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\fbb4e1bad1465f2e2566ca0515057e02\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Atid\.gradle\caches\9.6.0\transforms\5b95cd1a17f6e5cda1a89862803359f6\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\1e7af0a431af85d619ea2ae3cd5b5414\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\15cb89c8f257b08eabf4573193db13d0\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\614f8f2447fa3cefb0324e93c1d51dfd\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\785ee96e9dbf84cc2231c5150c7ee150\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+	package
+		INJECTED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.health.READ_SLEEP
+ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:3:5-76
+	android:name
+		ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:3:22-73
+queries
+ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:4:5-6:15
+package#com.google.android.apps.healthdata
+ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:5:9-70
+	android:name
+		ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:5:18-67
+application
+ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:7:5-42:19
+INJECTED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:7:5-42:19
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\d6ac77b65fd3e387487fb41a05b1c892\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\d6ac77b65fd3e387487fb41a05b1c892\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] C:\Users\Atid\.gradle\caches\9.6.0\transforms\0a995cfeac03a0576327e3116d8d9835\transformed\constraintlayout-2.2.1\AndroidManifest.xml:7:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] C:\Users\Atid\.gradle\caches\9.6.0\transforms\0a995cfeac03a0576327e3116d8d9835\transformed\constraintlayout-2.2.1\AndroidManifest.xml:7:5-20
+MERGED from [androidx.health.connect:connect-client:1.1.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\3453f1efe0b64e753d449be468218dbd\transformed\connect-client-1.1.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.health.connect:connect-client:1.1.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\3453f1efe0b64e753d449be468218dbd\transformed\connect-client-1.1.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\1d464c9d6afc58060b88df3b4f1557a7\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\1d464c9d6afc58060b88df3b4f1557a7\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Atid\.gradle\caches\9.6.0\transforms\c8bf5f9971fdbe09b76b1c21ba7bb90d\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Atid\.gradle\caches\9.6.0\transforms\c8bf5f9971fdbe09b76b1c21ba7bb90d\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.13.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\dcfed9fd296cb190033eb6621701d42c\transformed\core-1.13.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\dcfed9fd296cb190033eb6621701d42c\transformed\core-1.13.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Atid\.gradle\caches\9.6.0\transforms\a88ef213eedeae779ab98aab8e0eba98\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Atid\.gradle\caches\9.6.0\transforms\a88ef213eedeae779ab98aab8e0eba98\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Atid\.gradle\caches\9.6.0\transforms\5b95cd1a17f6e5cda1a89862803359f6\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Atid\.gradle\caches\9.6.0\transforms\5b95cd1a17f6e5cda1a89862803359f6\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\dcfed9fd296cb190033eb6621701d42c\transformed\core-1.13.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:10:9-35
+	android:label
+		ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:9:9-41
+	android:allowBackup
+		ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:8:9-36
+	android:theme
+		ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:11:9-49
+activity#com.bettersleep.app.LoginActivity
+ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:12:9-17:20
+	android:exported
+		ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:12:49-72
+	android:name
+		ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:12:19-48
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:13:13-16:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:14:17-69
+	android:name
+		ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:14:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:15:17-77
+	android:name
+		ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:15:27-74
+activity#com.bettersleep.app.RegisterActivity
+ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:18:9-79
+	android:exported
+		ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:18:52-76
+	android:name
+		ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:18:19-51
+activity#com.bettersleep.app.PermissionsRationaleActivity
+ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:19:9-23:20
+	android:exported
+		ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:19:64-87
+	android:name
+		ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:19:19-63
+intent-filter#action:name:androidx.health.ACTION_SHOW_PERMISSIONS_RATIONALE
+ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:20:13-22:29
+action#androidx.health.ACTION_SHOW_PERMISSIONS_RATIONALE
+ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:21:17-92
+	android:name
+		ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:21:25-89
+activity-alias#com.bettersleep.app.ViewPermissionUsageActivity
+ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:24:9-33:26
+	android:exported
+		ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:26:13-36
+	android:targetActivity
+		ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:27:13-67
+	android:permission
+		ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:28:13-80
+	android:name
+		ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:25:13-56
+intent-filter#action:name:android.intent.action.VIEW_PERMISSION_USAGE+category:name:android.intent.category.HEALTH_PERMISSIONS
+ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:29:13-32:29
+action#android.intent.action.VIEW_PERMISSION_USAGE
+ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:30:17-86
+	android:name
+		ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:30:25-83
+category#android.intent.category.HEALTH_PERMISSIONS
+ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:31:17-87
+	android:name
+		ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:31:27-84
+activity#com.bettersleep.app.DatabaseActivity
+ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:34:9-79
+	android:exported
+		ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:34:52-76
+	android:name
+		ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:34:19-51
+activity#com.bettersleep.app.SettingsActivity
+ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:35:9-79
+	android:exported
+		ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:35:52-76
+	android:name
+		ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:35:19-51
+activity#com.bettersleep.app.InsightsActivity
+ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:36:9-79
+	android:exported
+		ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:36:52-76
+	android:name
+		ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:36:19-51
+activity#com.bettersleep.app.EnvironmentActivity
+ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:37:9-82
+	android:exported
+		ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:37:55-79
+	android:name
+		ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:37:19-54
+activity#com.bettersleep.app.HistoryActivity
+ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:38:9-78
+	android:exported
+		ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:38:51-75
+	android:name
+		ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:38:19-50
+activity#com.bettersleep.app.ResultActivity
+ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:39:9-77
+	android:exported
+		ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:39:50-74
+	android:name
+		ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:39:19-49
+activity#com.bettersleep.app.QuestionnaireActivity
+ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:40:9-84
+	android:exported
+		ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:40:57-81
+	android:name
+		ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:40:19-56
+activity#com.bettersleep.app.HomeActivity
+ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:41:9-75
+	android:exported
+		ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:41:48-72
+	android:name
+		ADDED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:41:19-47
+uses-sdk
+INJECTED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\d6ac77b65fd3e387487fb41a05b1c892\transformed\material-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\d6ac77b65fd3e387487fb41a05b1c892\transformed\material-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] C:\Users\Atid\.gradle\caches\9.6.0\transforms\0a995cfeac03a0576327e3116d8d9835\transformed\constraintlayout-2.2.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] C:\Users\Atid\.gradle\caches\9.6.0\transforms\0a995cfeac03a0576327e3116d8d9835\transformed\constraintlayout-2.2.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\a73353ba61e402ad297e83d6754b3342\transformed\appcompat-resources-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\a73353ba61e402ad297e83d6754b3342\transformed\appcompat-resources-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\e53373387174eddc22c7f449f74afb37\transformed\appcompat-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\e53373387174eddc22c7f449f74afb37\transformed\appcompat-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.health.connect:connect-client:1.1.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\3453f1efe0b64e753d449be468218dbd\transformed\connect-client-1.1.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.health.connect:connect-client:1.1.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\3453f1efe0b64e753d449be468218dbd\transformed\connect-client-1.1.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc206128e0bb0fe0d5849f22b4233607\transformed\viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc206128e0bb0fe0d5849f22b4233607\transformed\viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\Atid\.gradle\caches\9.6.0\transforms\42407480a44bb2afd5475a2c25d5cd22\transformed\fragment-1.5.4\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\Atid\.gradle\caches\9.6.0\transforms\42407480a44bb2afd5475a2c25d5cd22\transformed\fragment-1.5.4\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.10.1] C:\Users\Atid\.gradle\caches\9.6.0\transforms\0b963c001a3a2da6de49a163d42c30b1\transformed\activity-1.10.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.10.1] C:\Users\Atid\.gradle\caches\9.6.0\transforms\0b963c001a3a2da6de49a163d42c30b1\transformed\activity-1.10.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\cd52a7e91f5fdf40600c83936f27bfd6\transformed\emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\cd52a7e91f5fdf40600c83936f27bfd6\transformed\emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\1d464c9d6afc58060b88df3b4f1557a7\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\1d464c9d6afc58060b88df3b4f1557a7\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\5d927a0bbb09e3e301111b1a52d3e3c7\transformed\transition-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\5d927a0bbb09e3e301111b1a52d3e3c7\transformed\transition-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\7330221b23f06391184c682d0561205e\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\7330221b23f06391184c682d0561205e\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\2577aba2e3e05fa270c776be1db2d6a1\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\2577aba2e3e05fa270c776be1db2d6a1\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\3b4d23bbe69770e56c3865d996fa7b5b\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\3b4d23bbe69770e56c3865d996fa7b5b\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\Atid\.gradle\caches\9.6.0\transforms\efdd31f0f7dcde3b3f686ae675e05dc7\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\Atid\.gradle\caches\9.6.0\transforms\efdd31f0f7dcde3b3f686ae675e05dc7\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\Atid\.gradle\caches\9.6.0\transforms\1468fe0d451aed06c73fe1cbdfda11dc\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\Atid\.gradle\caches\9.6.0\transforms\1468fe0d451aed06c73fe1cbdfda11dc\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Atid\.gradle\caches\9.6.0\transforms\c8bf5f9971fdbe09b76b1c21ba7bb90d\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Atid\.gradle\caches\9.6.0\transforms\c8bf5f9971fdbe09b76b1c21ba7bb90d\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\Atid\.gradle\caches\9.6.0\transforms\4b66514e29a45f1050f796d71eeca5f2\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\Atid\.gradle\caches\9.6.0\transforms\4b66514e29a45f1050f796d71eeca5f2\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\Atid\.gradle\caches\9.6.0\transforms\c7fbd0f06be5ee59f95e317665014a46\transformed\lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\Atid\.gradle\caches\9.6.0\transforms\c7fbd0f06be5ee59f95e317665014a46\transformed\lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.13.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\33ce040023beea8c4d0ed69ff091b5a5\transformed\core-ktx-1.13.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\33ce040023beea8c4d0ed69ff091b5a5\transformed\core-ktx-1.13.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\Atid\.gradle\caches\9.6.0\transforms\e4a4a752c785169fb4846ccc4ae2a935\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\Atid\.gradle\caches\9.6.0\transforms\e4a4a752c785169fb4846ccc4ae2a935\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\8389214d002ec66c375987c7148405bf\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\8389214d002ec66c375987c7148405bf\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\d715b5760a1a7accef9250a7cb3e0bc3\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\d715b5760a1a7accef9250a7cb3e0bc3\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\446e5ef5e4399536417ea1dbb1e8459c\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\446e5ef5e4399536417ea1dbb1e8459c\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\c2bb96f8bf56fdf359def0af373c169b\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\c2bb96f8bf56fdf359def0af373c169b\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\6b1b78baef0a83ff59a4d9111ae1ba79\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\6b1b78baef0a83ff59a4d9111ae1ba79\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\0ec877ed486ca26bb29b8dbf5785c83d\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\0ec877ed486ca26bb29b8dbf5785c83d\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.13.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\dcfed9fd296cb190033eb6621701d42c\transformed\core-1.13.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\dcfed9fd296cb190033eb6621701d42c\transformed\core-1.13.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\Atid\.gradle\caches\9.6.0\transforms\ae780df75ee5091d416441bae87cf6d7\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\Atid\.gradle\caches\9.6.0\transforms\ae780df75ee5091d416441bae87cf6d7\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Atid\.gradle\caches\9.6.0\transforms\b4902746172aa2c1774e843803b5b3fb\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Atid\.gradle\caches\9.6.0\transforms\b4902746172aa2c1774e843803b5b3fb\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\14264c2c94b3955c99e721cb7abbd262\transformed\core-viewtree-1.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\14264c2c94b3955c99e721cb7abbd262\transformed\core-viewtree-1.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\57b9b63f7c41252d62825113bf03d201\transformed\annotation-experimental-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\57b9b63f7c41252d62825113bf03d201\transformed\annotation-experimental-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\a4039b71c09f42ef7309ca26e356d4ed\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\a4039b71c09f42ef7309ca26e356d4ed\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\1721bc1a4fcc4c284d98d96410a98b33\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\1721bc1a4fcc4c284d98d96410a98b33\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Atid\.gradle\caches\9.6.0\transforms\a88ef213eedeae779ab98aab8e0eba98\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Atid\.gradle\caches\9.6.0\transforms\a88ef213eedeae779ab98aab8e0eba98\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\b4a8284e39b487c912f5849221e18c6c\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\b4a8284e39b487c912f5849221e18c6c\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\fbb4e1bad1465f2e2566ca0515057e02\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\fbb4e1bad1465f2e2566ca0515057e02\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Atid\.gradle\caches\9.6.0\transforms\5b95cd1a17f6e5cda1a89862803359f6\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Atid\.gradle\caches\9.6.0\transforms\5b95cd1a17f6e5cda1a89862803359f6\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\1e7af0a431af85d619ea2ae3cd5b5414\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\1e7af0a431af85d619ea2ae3cd5b5414\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\15cb89c8f257b08eabf4573193db13d0\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\15cb89c8f257b08eabf4573193db13d0\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\614f8f2447fa3cefb0324e93c1d51dfd\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\614f8f2447fa3cefb0324e93c1d51dfd\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\785ee96e9dbf84cc2231c5150c7ee150\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\785ee96e9dbf84cc2231c5150c7ee150\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml
+service#androidx.health.platform.client.impl.sdkservice.HealthDataSdkService
+ADDED from [androidx.health.connect:connect-client:1.1.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\3453f1efe0b64e753d449be468218dbd\transformed\connect-client-1.1.0\AndroidManifest.xml:24:9-32:19
+	android:enabled
+		ADDED from [androidx.health.connect:connect-client:1.1.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\3453f1efe0b64e753d449be468218dbd\transformed\connect-client-1.1.0\AndroidManifest.xml:26:13-35
+	android:exported
+		ADDED from [androidx.health.connect:connect-client:1.1.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\3453f1efe0b64e753d449be468218dbd\transformed\connect-client-1.1.0\AndroidManifest.xml:27:13-36
+	tools:ignore
+		ADDED from [androidx.health.connect:connect-client:1.1.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\3453f1efe0b64e753d449be468218dbd\transformed\connect-client-1.1.0\AndroidManifest.xml:28:13-43
+	android:name
+		ADDED from [androidx.health.connect:connect-client:1.1.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\3453f1efe0b64e753d449be468218dbd\transformed\connect-client-1.1.0\AndroidManifest.xml:25:13-96
+intent-filter#action:name:androidx.health.platform.client.ACTION_BIND_SDK_SERVICE
+ADDED from [androidx.health.connect:connect-client:1.1.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\3453f1efe0b64e753d449be468218dbd\transformed\connect-client-1.1.0\AndroidManifest.xml:29:13-31:29
+action#androidx.health.platform.client.ACTION_BIND_SDK_SERVICE
+ADDED from [androidx.health.connect:connect-client:1.1.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\3453f1efe0b64e753d449be468218dbd\transformed\connect-client-1.1.0\AndroidManifest.xml:30:17-98
+	android:name
+		ADDED from [androidx.health.connect:connect-client:1.1.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\3453f1efe0b64e753d449be468218dbd\transformed\connect-client-1.1.0\AndroidManifest.xml:30:25-95
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\1d464c9d6afc58060b88df3b4f1557a7\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Atid\.gradle\caches\9.6.0\transforms\c8bf5f9971fdbe09b76b1c21ba7bb90d\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Atid\.gradle\caches\9.6.0\transforms\c8bf5f9971fdbe09b76b1c21ba7bb90d\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Atid\.gradle\caches\9.6.0\transforms\a88ef213eedeae779ab98aab8e0eba98\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Atid\.gradle\caches\9.6.0\transforms\a88ef213eedeae779ab98aab8e0eba98\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\1d464c9d6afc58060b88df3b4f1557a7\transformed\emoji2-1.3.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\1d464c9d6afc58060b88df3b4f1557a7\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\1d464c9d6afc58060b88df3b4f1557a7\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\1d464c9d6afc58060b88df3b4f1557a7\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\1d464c9d6afc58060b88df3b4f1557a7\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\1d464c9d6afc58060b88df3b4f1557a7\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\1d464c9d6afc58060b88df3b4f1557a7\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Atid\.gradle\caches\9.6.0\transforms\c8bf5f9971fdbe09b76b1c21ba7bb90d\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Atid\.gradle\caches\9.6.0\transforms\c8bf5f9971fdbe09b76b1c21ba7bb90d\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Atid\.gradle\caches\9.6.0\transforms\c8bf5f9971fdbe09b76b1c21ba7bb90d\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\dcfed9fd296cb190033eb6621701d42c\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\dcfed9fd296cb190033eb6621701d42c\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\dcfed9fd296cb190033eb6621701d42c\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
+permission#com.bettersleep.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\dcfed9fd296cb190033eb6621701d42c\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\dcfed9fd296cb190033eb6621701d42c\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\dcfed9fd296cb190033eb6621701d42c\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\dcfed9fd296cb190033eb6621701d42c\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\dcfed9fd296cb190033eb6621701d42c\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
+uses-permission#com.bettersleep.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\dcfed9fd296cb190033eb6621701d42c\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\dcfed9fd296cb190033eb6621701d42c\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92

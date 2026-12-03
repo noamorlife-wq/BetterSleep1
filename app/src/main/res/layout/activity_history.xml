@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#151716">
+
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="YOUR JOURNEY" android:textColor="#B9BBB5" android:textSize="11sp"
+        android:letterSpacing="0.14" android:layout_marginBottom="10dp" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Sleep history" android:textColor="#F2F0E9" android:textSize="30sp"
+        android:fontFamily="serif" android:layout_marginBottom="16dp" />
+
+    <CalendarView android:id="@+id/historyCalendar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10dp" android:dateTextAppearance="@android:style/TextAppearance.Small" />
+
+    <TextView android:id="@+id/historySummary" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Your trend will appear here after a few check-ins." android:textColor="#B9BBB5" android:textSize="13sp"
+        android:padding="14dp" android:background="@drawable/card_surface" android:layout_marginBottom="12dp" />
+
+    <TextView android:id="@+id/emptyHistoryText" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1"
+        android:text="No sleep entries yet. Complete your first check-in to start your history."
+        android:textColor="#B9BBB5" android:textSize="15sp" android:gravity="center"
+        android:visibility="gone" />
+
+    <ListView android:id="@+id/historyList" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1"
+        android:divider="#30332F" android:dividerHeight="1dp"
+        android:background="#151716" />
+
+    <Button android:id="@+id/newSessionButton" android:layout_width="match_parent"
+        android:layout_height="54dp" android:text="New sleep check-in"
+        android:textAllCaps="false" android:textColor="#F2F0E9"
+        android:backgroundTint="#C5E86C" android:layout_marginTop="14dp" />
+    <Button android:id="@+id/homeButton" android:layout_width="match_parent"
+        android:layout_height="54dp" android:text="Back to welcome screen"
+        android:textAllCaps="false" android:textColor="#F2F0E9"
+        android:backgroundTint="#30332F" android:layout_marginTop="10dp" />
+</LinearLayout>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#151716">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="YOUR NIGHT, IN CONTEXT"
+            android:textColor="#B9BBB5"
+            android:textSize="11sp"
+            android:letterSpacing="0.14"
+            android:layout_marginBottom="10dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="How did you sleep?"
+            android:textColor="#F2F0E9"
+            android:textSize="30sp"
+            android:fontFamily="serif"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Answer for your most recent night. Your score is an educational estimate, not a medical measurement."
+            android:textColor="#B9BBB5"
+            android:textSize="14sp"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginBottom="26dp" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="How long did you sleep?" android:textColor="#F2F0E9" android:textStyle="bold"
+            android:layout_marginBottom="6dp" />
+        <Spinner android:id="@+id/durationSpinner" android:layout_width="match_parent"
+            android:layout_height="52dp" android:backgroundTint="#C5E86C"
+            android:layout_marginBottom="20dp" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="How long did it take to fall asleep?" android:textColor="#F2F0E9"
+            android:textStyle="bold" android:layout_marginBottom="6dp" />
+        <Spinner android:id="@+id/latencySpinner" android:layout_width="match_parent"
+            android:layout_height="52dp" android:backgroundTint="#C5E86C"
+            android:layout_marginBottom="20dp" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="How many times did you wake up?" android:textColor="#F2F0E9"
+            android:textStyle="bold" android:layout_marginBottom="6dp" />
+        <Spinner android:id="@+id/awakeningsSpinner" android:layout_width="match_parent"
+            android:layout_height="52dp" android:backgroundTint="#C5E86C"
+            android:layout_marginBottom="20dp" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="How refreshed did you feel?" android:textColor="#F2F0E9"
+            android:textStyle="bold" android:layout_marginBottom="6dp" />
+        <Spinner android:id="@+id/refreshedSpinner" android:layout_width="match_parent"
+            android:layout_height="52dp" android:backgroundTint="#C5E86C"
+            android:layout_marginBottom="28dp" />
+
+        <Button android:id="@+id/calculateButton" android:layout_width="match_parent"
+            android:layout_height="56dp" android:text="Calculate my score"
+            android:textAllCaps="false" android:textColor="#F2F0E9"
+            android:backgroundTint="#C5E86C" />
+    </LinearLayout>
+</ScrollView>

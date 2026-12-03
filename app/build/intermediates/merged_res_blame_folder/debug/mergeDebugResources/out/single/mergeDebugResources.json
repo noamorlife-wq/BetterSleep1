@@ -1,0 +1,54 @@
+[
+    {
+        "merged": "com.bettersleep.app-debug-33:/layout_activity_register.xml.flat",
+        "source": "com.bettersleep.app-main-35:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.bettersleep.app-debug-33:/layout_activity_login.xml.flat",
+        "source": "com.bettersleep.app-main-35:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.bettersleep.app-debug-33:/drawable_card_surface.xml.flat",
+        "source": "com.bettersleep.app-main-35:/drawable/card_surface.xml"
+    },
+    {
+        "merged": "com.bettersleep.app-debug-33:/layout_activity_database.xml.flat",
+        "source": "com.bettersleep.app-main-35:/layout/activity_database.xml"
+    },
+    {
+        "merged": "com.bettersleep.app-debug-33:/layout_activity_insights.xml.flat",
+        "source": "com.bettersleep.app-main-35:/layout/activity_insights.xml"
+    },
+    {
+        "merged": "com.bettersleep.app-debug-33:/layout_activity_history.xml.flat",
+        "source": "com.bettersleep.app-main-35:/layout/activity_history.xml"
+    },
+    {
+        "merged": "com.bettersleep.app-debug-33:/layout_activity_home.xml.flat",
+        "source": "com.bettersleep.app-main-35:/layout/activity_home.xml"
+    },
+    {
+        "merged": "com.bettersleep.app-debug-33:/layout_activity_questionnaire.xml.flat",
+        "source": "com.bettersleep.app-main-35:/layout/activity_questionnaire.xml"
+    },
+    {
+        "merged": "com.bettersleep.app-debug-33:/layout_activity_environment.xml.flat",
+        "source": "com.bettersleep.app-main-35:/layout/activity_environment.xml"
+    },
+    {
+        "merged": "com.bettersleep.app-debug-33:/layout_activity_settings.xml.flat",
+        "source": "com.bettersleep.app-main-35:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "com.bettersleep.app-debug-33:/drawable_bettersleep_logo.xml.flat",
+        "source": "com.bettersleep.app-main-35:/drawable/bettersleep_logo.xml"
+    },
+    {
+        "merged": "com.bettersleep.app-debug-33:/drawable_auth_field.xml.flat",
+        "source": "com.bettersleep.app-main-35:/drawable/auth_field.xml"
+    },
+    {
+        "merged": "com.bettersleep.app-debug-33:/layout_activity_result.xml.flat",
+        "source": "com.bettersleep.app-main-35:/layout/activity_result.xml"
+    }
+]
