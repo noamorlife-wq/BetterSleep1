@@ -7,7 +7,8 @@ import android.database.sqlite.SQLiteOpenHelper;
 /** Local SQLite schema. Every migration preserves existing records. */
 public final class SleepDatabaseHelper extends SQLiteOpenHelper {
     public static final String DATABASE_NAME = "bettersleep.db";
-    public static final int DATABASE_VERSION = 4;
+    /** Kept at 5 to match Room BetterSleepDatabase; legacy helper is deprecated. */
+    public static final int DATABASE_VERSION = 5;
     public static final String TABLE_SESSIONS = "sleep_sessions";
     public static final String TABLE_USERS = "users";
     public static final String COL_ID = "_id";

@@ -2,18 +2,22 @@ package com.bettersleep.app;
 
 import android.content.Intent;
 import android.os.Bundle;
-import android.widget.ArrayAdapter;
 import android.widget.Button;
-import android.widget.Spinner;
+import android.widget.TextView;
 
+import com.bettersleep.app.scoring.SleepScoreCalculator;
+import com.bettersleep.app.ui.GlassOptionPicker;
+import com.bettersleep.app.ui.UiChrome;
 
+/** Tactile 1-tap Warm Liquid Glass sleep check-in with live score preview. */
 public class QuestionnaireActivity extends BaseAuthActivity {
-    private Spinner durationSpinner;
-    private Spinner latencySpinner;
-    private Spinner awakeningsSpinner;
-    private Spinner refreshedSpinner;
+    private GlassOptionPicker durationPicker;
+    private GlassOptionPicker latencyPicker;
+    private GlassOptionPicker awakeningsPicker;
+    private GlassOptionPicker refreshedPicker;
+    private TextView liveScorePill;
 
-    // הערכים המספריים תואמים לסדר האפשרויות שמוצג בכל Spinner.
+    // Numeric values match the exact order of options shown in each picker.
     private final int[] durationValues = {240, 300, 360, 420, 480, 540, 600};
     private final int[] latencyValues = {10, 23, 38, 55};
     private final int[] awakeningsValues = {0, 1, 2, 3, 4};
@@ -25,49 +29,57 @@ public class QuestionnaireActivity extends BaseAuthActivity {
         if (redirectIfSignedOut()) return;
         setContentView(R.layout.activity_questionnaire);
 
-        durationSpinner = findViewById(R.id.durationSpinner);
-        latencySpinner = findViewById(R.id.latencySpinner);
-        awakeningsSpinner = findViewById(R.id.awakeningsSpinner);
-        refreshedSpinner = findViewById(R.id.refreshedSpinner);
+        UiChrome.applySystemBarPadding(findViewById(R.id.questionnaireScroll), true, true, 16);
+        UiChrome.animateEntrance(findViewById(R.id.questionnaireContent));
+
+        findViewById(R.id.checkInBackButton).setOnClickListener(v -> finish());
+        liveScorePill = findViewById(R.id.liveScorePreviewPill);
+        durationPicker = findViewById(R.id.durationPicker);
+        latencyPicker = findViewById(R.id.latencyPicker);
+        awakeningsPicker = findViewById(R.id.awakeningsPicker);
+        refreshedPicker = findViewById(R.id.refreshedPicker);
         Button calculateButton = findViewById(R.id.calculateButton);
 
-        setSpinnerItems(durationSpinner, new String[]{
-                "4 hours", "5 hours", "6 hours", "7 hours", "8 hours", "9 hours", "10 hours"
-        });
-        setSpinnerItems(latencySpinner, new String[]{
-                "0–15 minutes", "16–30 minutes", "31–45 minutes", "46+ minutes"
-        });
-        setSpinnerItems(awakeningsSpinner, new String[]{
-                "0 times", "1 time", "2 times", "3 times", "4 or more times"
-        });
-        setSpinnerItems(refreshedSpinner, new String[]{
-                "1 — Not refreshed", "2 — A little", "3 — Okay", "4 — Refreshed", "5 — Very refreshed"
-        });
+        durationPicker.setOptions(new String[]{
+                "4h", "5h", "6h", "7h", "8h", "9h", "10h"
+        }, 4, idx -> updatePreview());
 
-        // בחירות ברירת מחדל הגיוניות לטופס הדגמה.
-        durationSpinner.setSelection(4); // 8 שעות
-        refreshedSpinner.setSelection(2); // דירוג 3 מתוך 5
+        latencyPicker.setOptions(new String[]{
+                "0–15 min", "16–30 min", "31–45 min", "46+ min"
+        }, 0, idx -> updatePreview());
 
+        awakeningsPicker.setOptions(new String[]{
+                "0", "1", "2", "3", "4+"
+        }, 0, idx -> updatePreview());
+
+        refreshedPicker.setOptions(new String[]{
+                "1 · Low", "2 · Meh", "3 · Okay", "4 · Good", "5 · Great"
+        }, 2, idx -> updatePreview());
+
+        updatePreview();
         calculateButton.setOnClickListener(view -> submitAnswers());
     }
 
-    private void setSpinnerItems(Spinner spinner, String[] items) {
-        ArrayAdapter<String> adapter = new ArrayAdapter<>(
-                this, android.R.layout.simple_spinner_item, items);
-        adapter.setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item);
-        spinner.setAdapter(adapter);
+    private void updatePreview() {
+        int score = SleepScoreCalculator.calculateScore(
+                durationValues[durationPicker.getSelectedIndex()],
+                latencyValues[latencyPicker.getSelectedIndex()],
+                awakeningsValues[awakeningsPicker.getSelectedIndex()],
+                refreshedValues[refreshedPicker.getSelectedIndex()]);
+        liveScorePill.setText("Est. " + score);
     }
 
     private void submitAnswers() {
         Intent intent = new Intent(this, ResultActivity.class);
         intent.putExtra(ResultActivity.EXTRA_DURATION_MINUTES,
-                durationValues[durationSpinner.getSelectedItemPosition()]);
+                durationValues[durationPicker.getSelectedIndex()]);
         intent.putExtra(ResultActivity.EXTRA_LATENCY_MINUTES,
-                latencyValues[latencySpinner.getSelectedItemPosition()]);
+                latencyValues[latencyPicker.getSelectedIndex()]);
         intent.putExtra(ResultActivity.EXTRA_AWAKENINGS,
-                awakeningsValues[awakeningsSpinner.getSelectedItemPosition()]);
+                awakeningsValues[awakeningsPicker.getSelectedIndex()]);
         intent.putExtra(ResultActivity.EXTRA_REFRESH_RATING,
-                refreshedValues[refreshedSpinner.getSelectedItemPosition()]);
+                refreshedValues[refreshedPicker.getSelectedIndex()]);
         startActivity(intent);
+        overridePendingTransition(android.R.anim.fade_in, android.R.anim.fade_out);
     }
 }

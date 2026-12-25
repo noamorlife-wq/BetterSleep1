@@ -1,20 +1,37 @@
 package com.bettersleep.app;
 
 import android.content.Intent;
+import android.content.SharedPreferences;
+import android.graphics.Typeface;
 import android.os.Bundle;
-import android.widget.Button;
+import android.view.View;
+import android.widget.LinearLayout;
 import android.widget.ProgressBar;
 import android.widget.TextView;
 
+import androidx.core.content.ContextCompat;
+import androidx.core.content.res.ResourcesCompat;
 
+import com.bettersleep.app.analytics.SleepScoreCalculatorV2;
 import com.bettersleep.app.auth.SessionManager;
+import com.bettersleep.app.data.ProfileRepository;
 import com.bettersleep.app.data.SleepHistoryStore;
-import com.bettersleep.app.scoring.SleepScoreCalculator;
+import com.bettersleep.app.domain.AgeBand;
+import com.bettersleep.app.domain.RecommendationItem;
+import com.bettersleep.app.domain.ScoreBreakdown;
+import com.bettersleep.app.presentation.library.ArticleDetailActivity;
+import com.bettersleep.app.recommendations.RecommendationEngine;
+import com.bettersleep.app.ui.GlassCardLayout;
+import com.bettersleep.app.ui.SleepScoreRingView;
+import com.bettersleep.app.ui.UiChrome;
+import com.bettersleep.app.utils.AppExecutors;
 
 import java.text.SimpleDateFormat;
 import java.util.Date;
+import java.util.List;
 import java.util.Locale;
 
+/** Animated Warm Liquid Glass sleep reflection backed by age-aware scoring & cited recommendations. */
 public class ResultActivity extends BaseAuthActivity {
     public static final String EXTRA_DURATION_MINUTES = "durationMinutes";
     public static final String EXTRA_LATENCY_MINUTES = "latencyMinutes";
@@ -27,6 +44,10 @@ public class ResultActivity extends BaseAuthActivity {
         if (redirectIfSignedOut()) return;
         setContentView(R.layout.activity_result);
 
+        UiChrome.applySystemBarPadding(findViewById(R.id.resultScroll), true, true, 16);
+        UiChrome.animateEntrance(findViewById(R.id.resultContent));
+        findViewById(R.id.resultBackButton).setOnClickListener(v -> finish());
+
         if (!getIntent().hasExtra(EXTRA_DURATION_MINUTES)
                 || !getIntent().hasExtra(EXTRA_LATENCY_MINUTES)
                 || !getIntent().hasExtra(EXTRA_AWAKENINGS)
@@ -35,93 +56,139 @@ public class ResultActivity extends BaseAuthActivity {
             return;
         }
 
-        int duration = getIntent().getIntExtra(EXTRA_DURATION_MINUTES, 480);
-        int latency = getIntent().getIntExtra(EXTRA_LATENCY_MINUTES, 10);
-        int awakenings = getIntent().getIntExtra(EXTRA_AWAKENINGS, 0);
-        int refreshed = getIntent().getIntExtra(EXTRA_REFRESH_RATING, 3);
+        final int duration = getIntent().getIntExtra(EXTRA_DURATION_MINUTES, 480);
+        final int latency = getIntent().getIntExtra(EXTRA_LATENCY_MINUTES, 10);
+        final int awakenings = getIntent().getIntExtra(EXTRA_AWAKENINGS, 0);
+        final int refreshed = getIntent().getIntExtra(EXTRA_REFRESH_RATING, 3);
+        final boolean shouldSave = (savedInstanceState == null);
+        final String date = new SimpleDateFormat("dd MMM yyyy, HH:mm", Locale.getDefault()).format(new Date());
 
-        // החישוב מתבצע במקום אחד בלבד: SleepScoreCalculator.
-        int score = SleepScoreCalculator.calculateScore(duration, latency, awakenings, refreshed);
-        String date = new SimpleDateFormat("dd MMM yyyy, HH:mm", Locale.getDefault()).format(new Date());
-        SleepSession session = new SleepSession(date, duration, latency, awakenings, refreshed, score);
+        ((TextView) findViewById(R.id.durationDetail)).setText(String.format(Locale.getDefault(), "%.1f hrs", duration / 60.0));
+        ((TextView) findViewById(R.id.latencyDetail)).setText(latency + " min");
+        ((TextView) findViewById(R.id.awakeningsDetail)).setText(awakenings >= 4 ? "4+" : String.valueOf(awakenings));
+        ((TextView) findViewById(R.id.refreshedDetail)).setText(refreshed + " / 5");
 
-        // שומרים היסטוריה מקומית רק בעת פתיחת המסך לראשונה,
-        // כדי לא לשמור אותה תוצאה שוב בסיבוב מסך.
-        if (savedInstanceState == null) {
-            SleepHistoryStore.saveSession(this, session);
-        }
+        AppExecutors.diskIO().execute(() -> {
+            AgeBand ageBand = new ProfileRepository(getApplicationContext()).getAgeBandBlocking(getApplicationContext());
+            ScoreBreakdown breakdown = SleepScoreCalculatorV2.calculate(duration, latency, awakenings, refreshed, ageBand);
+            if (shouldSave) {
+                SleepSession session = new SleepSession(date, duration, latency, awakenings, refreshed, breakdown.totalScore);
+                SleepHistoryStore.saveSession(getApplicationContext(), session);
+            }
+            SharedPreferences room = getSharedPreferences(
+                    SessionManager.userScoped(getApplicationContext(), "bettersleep_environment"), MODE_PRIVATE);
+            RecommendationEngine.RoomContext roomCtx = new RecommendationEngine.RoomContext(
+                    room.contains("temperature"),
+                    room.getInt("temperature", 1),
+                    room.getInt("light", 0),
+                    room.getInt("noise", 0),
+                    room.getInt("screen", 0),
+                    room.getInt("caffeine", 0));
+            List<RecommendationItem> recs = RecommendationEngine.buildRecommendations(
+                    duration, latency, awakenings, refreshed, ageBand, roomCtx);
 
-        TextView scoreNumber = findViewById(R.id.scoreNumber);
-        ProgressBar scoreProgress = findViewById(R.id.scoreProgress);
-        TextView scoreMessage = findViewById(R.id.scoreMessage);
-        TextView durationDetail = findViewById(R.id.durationDetail);
-        TextView latencyDetail = findViewById(R.id.latencyDetail);
-        TextView awakeningsDetail = findViewById(R.id.awakeningsDetail);
-        TextView refreshedDetail = findViewById(R.id.refreshedDetail);
-        TextView recommendationText = findViewById(R.id.recommendationText);
-        Button historyButton = findViewById(R.id.historyButton);
-        Button againButton = findViewById(R.id.againButton);
+            AppExecutors.mainThread().execute(() -> {
+                if (isFinishing() || isDestroyed()) return;
+                renderResults(breakdown, recs);
+            });
+        });
 
-        scoreNumber.setText(String.valueOf(score));
-        scoreProgress.setProgress(score);
-        scoreMessage.setText(getScoreMessage(score));
-        durationDetail.setText(String.format(Locale.getDefault(), "Sleep duration: %.1f hours", duration / 60.0));
-        latencyDetail.setText("Time to fall asleep: " + latency + " minutes (estimate)");
-        awakeningsDetail.setText("Awakenings: " + (awakenings >= 4 ? "4 or more" : awakenings));
-        refreshedDetail.setText("How refreshed you felt: " + refreshed + "/5");
-        recommendationText.setText(buildRecommendations(duration, latency, awakenings, refreshed));
-
-        historyButton.setOnClickListener(view ->
-                startActivity(new Intent(this, HistoryActivity.class)));
-        againButton.setOnClickListener(view -> {
+        findViewById(R.id.historyButton).setOnClickListener(view ->
+                UiChrome.navigateSmooth(this, HistoryActivity.class));
+        findViewById(R.id.againButton).setOnClickListener(view -> {
             Intent intent = new Intent(this, QuestionnaireActivity.class);
             intent.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP);
             startActivity(intent);
             finish();
         });
+        findViewById(R.id.resultHomeButton).setOnClickListener(view -> {
+            Intent intent = new Intent(this, HomeActivity.class);
+            intent.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP);
+            startActivity(intent);
+            finish();
+        });
+    }
+
+    private void renderResults(ScoreBreakdown b, List<RecommendationItem> recs) {
+        SleepScoreRingView ring = findViewById(R.id.resultScoreRing);
+        ring.setScore(b.totalScore, true);
+        ((TextView) findViewById(R.id.scoreNumber)).setText(String.valueOf(b.totalScore));
+        ((ProgressBar) findViewById(R.id.scoreProgress)).setProgress(b.totalScore);
+        ((TextView) findViewById(R.id.scoreMessage)).setText(getScoreMessage(b.totalScore));
+
+        TextView recText = findViewById(R.id.recommendationText);
+        StringBuilder sb = new StringBuilder();
+        sb.append(b.explanation).append("\n\n");
+        sb.append("Sub-scores  ·  Duration ").append(b.durationScore)
+                .append("  ·  Latency ").append(b.latencyScore)
+                .append("  ·  Awakenings ").append(b.awakeningsScore)
+                .append("  ·  Refreshed ").append(b.refreshScore)
+                .append("\n\nTap a suggestion below to read its research source:");
+        recText.setText(sb.toString());
+
+        View parent = (View) recText.getParent();
+        if (parent instanceof LinearLayout) {
+            LinearLayout container = (LinearLayout) parent;
+            // Remove any previously injected cards on refresh
+            for (int i = container.getChildCount() - 1; i >= 0; i--) {
+                if ("rec_card".equals(container.getChildAt(i).getTag())) container.removeViewAt(i);
+            }
+            float d = getResources().getDisplayMetrics().density;
+            int pad = Math.round(14 * d);
+            int gap = Math.round(10 * d);
+            Typeface titleFont = ResourcesCompat.getFont(this, R.font.plus_jakarta_sans_600);
+            Typeface badgeFont = ResourcesCompat.getFont(this, R.font.manrope_700);
+            Typeface bodyFont = ResourcesCompat.getFont(this, R.font.manrope_400);
+
+            for (RecommendationItem item : recs) {
+                GlassCardLayout card = new GlassCardLayout(this);
+                card.setTag("rec_card");
+                card.setOrientation(LinearLayout.VERTICAL);
+                card.setPadding(pad, pad, pad, pad);
+                card.setClickable(true);
+                card.setFocusable(true);
+                LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(
+                        LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT);
+                lp.topMargin = gap;
+                card.setLayoutParams(lp);
+
+                TextView tier = new TextView(this);
+                tier.setText(item.evidenceTier.badgeLabel + "  ·  Read science ↗");
+                tier.setTextSize(11f);
+                tier.setTextColor(ContextCompat.getColor(this, R.color.accent_primary));
+                if (badgeFont != null) tier.setTypeface(badgeFont);
+
+                TextView t = new TextView(this);
+                t.setText(item.title);
+                t.setTextSize(15f);
+                t.setPadding(0, Math.round(4 * d), 0, 0);
+                t.setTextColor(ContextCompat.getColor(this, R.color.ink_primary));
+                if (titleFont != null) t.setTypeface(titleFont);
+
+                TextView m = new TextView(this);
+                m.setText(item.message);
+                m.setTextSize(13.5f);
+                m.setPadding(0, Math.round(3 * d), 0, 0);
+                m.setTextColor(ContextCompat.getColor(this, R.color.ink_secondary));
+                if (bodyFont != null) m.setTypeface(bodyFont);
+
+                card.addView(tier);
+                card.addView(t);
+                card.addView(m);
+                card.setOnClickListener(v -> {
+                    Intent i = new Intent(this, ArticleDetailActivity.class);
+                    i.putExtra(ArticleDetailActivity.EXTRA_ARTICLE_ID, item.articleId);
+                    startActivity(i);
+                });
+                container.addView(card);
+            }
+        }
     }
 
     private String getScoreMessage(int score) {
         if (score >= 85) return "A strong night by your self-reported answers";
-        if (score >= 70) return "A decent start — one habit may help";
-        if (score >= 50) return "There is room to improve your sleep routine";
-        return "Start with one small, consistent sleep habit";
-    }
-
-    private String buildRecommendations(int duration, int latency, int awakenings, int refreshed) {
-        StringBuilder recommendations = new StringBuilder();
-        if (duration < 480) {
-            recommendations.append("• Try giving yourself a little more time for sleep.\n");
-        } else if (duration > 540) {
-            recommendations.append("• Keep track of whether this amount of sleep leaves you feeling rested.\n");
-        }
-        if (latency > 30) {
-            recommendations.append("• Consider a calm wind-down routine and less bright screen light before bed.\n");
-        }
-        if (awakenings >= 2) {
-            recommendations.append("• Notice whether noise, light, room temperature, or late caffeine affects your night.\n");
-        }
-        if (refreshed <= 2) {
-            recommendations.append("• Keep a regular sleep and wake time for a few days and note how you feel.\n");
-        }
-        // הקשר סביבתי שנשמר במסך הסביבה. אלו דיווחים ידניים, לא קריאות מחיישן.
-        android.content.SharedPreferences room = getSharedPreferences(SessionManager.userScoped(this, "bettersleep_environment"), MODE_PRIVATE);
-        if (room.contains("temperature")) {
-            int temperature = room.getInt("temperature", 1);
-            int light = room.getInt("light", 0);
-            int noise = room.getInt("noise", 0);
-            int screen = room.getInt("screen", 0);
-            int caffeine = room.getInt("caffeine", 0);
-            if (temperature >= 2 && temperature <= 3) recommendations.append("• Your room was reported as warm/hot. Try a cooler, comfortable room if possible.\n");
-            if (light == 2) recommendations.append("• You reported bright light in the room. Consider reducing light exposure during sleep.\n");
-            if (noise >= 1 && noise <= 2) recommendations.append("• You reported overnight noise. Notice whether quieter surroundings change how rested you feel.\n");
-            if (screen == 2) recommendations.append("• You reported bright screen use just before bed. Try a calmer wind-down and compare future nights.\n");
-            if (caffeine == 1 || caffeine == 2) recommendations.append("• You reported caffeine within six hours of bedtime. Track its timing and how you feel the next morning.\n");
-        }
-        if (recommendations.length() == 0) {
-            recommendations.append("• Keep your routine consistent and continue tracking how you feel.");
-        }
-        recommendations.append("\nThe score uses your self-reported sleep duration (40%), time to fall asleep (20%), awakenings (20%) and refreshed feeling (20%). Room context informs suggestions but is not yet part of the numeric score.\n\nEducational estimate only — not a medical measurement.");
-        return recommendations.toString();
+        if (score >= 70) return "A solid start — one small habit may help";
+        if (score >= 50) return "There is room to soften your evening routine";
+        return "Start with one gentle, consistent habit";
     }
 }

@@ -1,17 +1,485 @@
-<?xml version="1.0" encoding="utf-8"?><ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/soft_cream"><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp"><TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="INSIGHTS, NOT JUDGEMENT" android:textSize="10sp" android:letterSpacing="0.14" android:textColor="@color/mushroom_brown" android:layout_marginBottom="10dp"/><TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Small experiments. Better understanding." android:textSize="29sp" android:fontFamily="serif" android:textColor="@color/soft_charcoal" android:layout_marginBottom="16dp"/><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="18dp" android:background="@drawable/card_surface" android:layout_marginBottom="18dp"><TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="YOUR PATTERN SO FAR" android:textSize="10sp" android:letterSpacing="0.12" android:textColor="@color/mushroom_brown"/><TextView android:id="@+id/personalInsightText" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Complete check-ins to unlock personal insights." android:textSize="16sp" android:textColor="@color/soft_charcoal" android:lineSpacingExtra="5dp" android:layout_marginTop="10dp"/></LinearLayout><TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="TRY ONE THING" android:textSize="10sp" android:letterSpacing="0.14" android:textColor="@color/mushroom_brown" android:layout_marginBottom="8dp"/><TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="01  Keep your wake-up time consistent
-A regular schedule can help anchor your body clock.
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
 
-02  Make the room dark, quiet and comfortable
-Track light, noise and temperature rather than guessing what caused a rough night.
+    <com.bettersleep.app.ui.LiquidGlassBackdropView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
 
-03  Give yourself a screen-free wind-down
-Try a calmer last part of the evening and compare how you feel.
+    <ScrollView
+        android:id="@+id/insightsScroll"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:fillViewport="true"
+        android:overScrollMode="never">
 
-04  Watch caffeine timing
-Caffeine can affect sleep for hours; record timing to learn what works for you." android:textSize="15sp" android:textColor="@color/soft_charcoal" android:lineSpacingExtra="6dp" android:layout_marginBottom="20dp"/><TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="RESEARCH STARTING POINTS" android:textSize="10sp" android:letterSpacing="0.14" android:textColor="@color/mushroom_brown" android:layout_marginBottom="8dp"/><TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="CDC — About Sleep
-https://www.cdc.gov/sleep/
+        <LinearLayout
+            android:id="@+id/insightsContent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="20dp"
+            android:paddingTop="14dp"
+            android:paddingEnd="20dp"
+            android:paddingBottom="16dp">
 
-NHLBI — Healthy Sleep Habits
-https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits
+            <TextView
+                style="@style/Text.BetterSleep.Eyebrow"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Insights, not judgement" />
 
-General education only. This app does not diagnose sleep disorders or claim one factor caused your score." android:textSize="13sp" android:textColor="@color/mushroom_brown" android:lineSpacingExtra="5dp"/></LinearLayout></ScrollView>
+            <TextView
+                style="@style/Text.BetterSleep.Hero"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:layout_marginBottom="18dp"
+                android:text="Small experiments.\nBetter understanding." />
+
+            <!-- Personal Comparison Hero Glass Card -->
+            <com.bettersleep.app.ui.GlassCardLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20dp"
+                android:orientation="vertical"
+                android:padding="20dp"
+                app:glassRadius="@dimen/radius_xl"
+                app:glassShowReflection="true"
+                app:glassShowShadow="true"
+                app:glassStrength="strong">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+                    <TextView
+                        style="@style/Text.BetterSleep.Eyebrow"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Your pattern so far" />
+                    <TextView
+                        android:id="@+id/insightDeltaPill"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/bg_badge_soft"
+                        android:fontFamily="@font/manrope_700"
+                        android:paddingStart="10dp"
+                        android:paddingTop="4dp"
+                        android:paddingEnd="10dp"
+                        android:paddingBottom="4dp"
+                        android:text="Getting started"
+                        android:textColor="@color/accent_primary"
+                        android:textSize="11sp" />
+                </LinearLayout>
+
+                <!-- Optional side-by-side comparison -->
+                <LinearLayout
+                    android:id="@+id/insightCompareRow"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:baselineAligned="false"
+                    android:orientation="horizontal"
+                    android:visibility="gone">
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+                        <TextView
+                            style="@style/Text.BetterSleep.Caption"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Previous night" />
+                        <TextView
+                            android:id="@+id/insightPrevScore"
+                            style="@style/Text.BetterSleep.Metric"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="2dp"
+                            android:text="—"
+                            android:textSize="26sp" />
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+                        <TextView
+                            style="@style/Text.BetterSleep.Caption"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Latest night" />
+                        <TextView
+                            android:id="@+id/insightLatestScore"
+                            style="@style/Text.BetterSleep.Metric"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="2dp"
+                            android:text="—"
+                            android:textColor="@color/accent_primary"
+                            android:textSize="26sp" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/personalInsightText"
+                    style="@style/Text.BetterSleep.Body"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:lineSpacingExtra="5dp"
+                    android:text="Complete check-ins to unlock personal insights."
+                    android:textColor="@color/ink_primary" />
+            </com.bettersleep.app.ui.GlassCardLayout>
+
+            <!-- Science Library Launch Card -->
+            <com.bettersleep.app.ui.GlassCardLayout
+                android:id="@+id/openLibraryFromInsights"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="16dp"
+                app:glassPressScale="true"
+                app:glassRadius="@dimen/radius_lg"
+                app:glassShowReflection="true"
+                app:glassShowShadow="true"
+                app:glassStrength="strong">
+                <FrameLayout
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:background="@drawable/bg_badge_soft">
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:layout_gravity="center"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_book"
+                        app:tint="@color/accent_primary" />
+                </FrameLayout>
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="14dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/plus_jakarta_sans_600"
+                        android:text="Explore the Sleep Science Library"
+                        android:textColor="@color/ink_primary"
+                        android:textSize="15sp" />
+                    <TextView
+                        style="@style/Text.BetterSleep.Caption"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="14 cited guides, myth-busters &amp; 18-term glossary" />
+                </LinearLayout>
+                <ImageView
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_chevron_right" />
+            </com.bettersleep.app.ui.GlassCardLayout>
+
+            <TextView
+                style="@style/Text.BetterSleep.Eyebrow"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:text="Try one gentle habit" />
+
+            <!-- Habit 01 -->
+            <com.bettersleep.app.ui.GlassCardLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="16dp"
+                app:glassRadius="@dimen/radius_lg"
+                app:glassShowReflection="true"
+                app:glassShowShadow="true"
+                app:glassStrength="regular">
+                <FrameLayout
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:background="@drawable/bg_badge_soft">
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:layout_gravity="center"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_clock"
+                        app:tint="@color/accent_primary" />
+                </FrameLayout>
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="14dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/plus_jakarta_sans_600"
+                        android:text="Keep wake-up time steady"
+                        android:textColor="@color/ink_primary"
+                        android:textSize="15sp" />
+                    <TextView
+                        style="@style/Text.BetterSleep.Caption"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="A regular morning anchor helps steady your body clock." />
+                </LinearLayout>
+            </com.bettersleep.app.ui.GlassCardLayout>
+
+            <!-- Habit 02 -->
+            <com.bettersleep.app.ui.GlassCardLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="16dp"
+                app:glassRadius="@dimen/radius_lg"
+                app:glassShowReflection="true"
+                app:glassShowShadow="true"
+                app:glassStrength="regular">
+                <FrameLayout
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:background="@drawable/bg_badge_soft"
+                    android:backgroundTint="@color/accent_peach_soft">
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:layout_gravity="center"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_room"
+                        app:tint="@color/accent_peach" />
+                </FrameLayout>
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="14dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/plus_jakarta_sans_600"
+                        android:text="Cool, dark &amp; quiet room"
+                        android:textColor="@color/ink_primary"
+                        android:textSize="15sp" />
+                    <TextView
+                        style="@style/Text.BetterSleep.Caption"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="Log light, noise, and temperature instead of guessing." />
+                </LinearLayout>
+            </com.bettersleep.app.ui.GlassCardLayout>
+
+            <!-- Habit 03 -->
+            <com.bettersleep.app.ui.GlassCardLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="16dp"
+                app:glassRadius="@dimen/radius_lg"
+                app:glassShowReflection="true"
+                app:glassShowShadow="true"
+                app:glassStrength="regular">
+                <FrameLayout
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:background="@drawable/bg_badge_soft">
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:layout_gravity="center"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_screen"
+                        app:tint="@color/accent_lavender" />
+                </FrameLayout>
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="14dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/plus_jakarta_sans_600"
+                        android:text="Screen-free wind-down"
+                        android:textColor="@color/ink_primary"
+                        android:textSize="15sp" />
+                    <TextView
+                        style="@style/Text.BetterSleep.Caption"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="Try a calmer final 30 minutes and compare tomorrow morning." />
+                </LinearLayout>
+            </com.bettersleep.app.ui.GlassCardLayout>
+
+            <!-- Habit 04 -->
+            <com.bettersleep.app.ui.GlassCardLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="16dp"
+                app:glassRadius="@dimen/radius_lg"
+                app:glassShowReflection="true"
+                app:glassShowShadow="true"
+                app:glassStrength="regular">
+                <FrameLayout
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:background="@drawable/bg_badge_soft"
+                    android:backgroundTint="@color/accent_sage_soft">
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:layout_gravity="center"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_coffee"
+                        app:tint="@color/accent_sage" />
+                </FrameLayout>
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="14dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/plus_jakarta_sans_600"
+                        android:text="Watch caffeine timing"
+                        android:textColor="@color/ink_primary"
+                        android:textSize="15sp" />
+                    <TextView
+                        style="@style/Text.BetterSleep.Caption"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="Caffeine lingers for hours; note timing to see what fits you." />
+                </LinearLayout>
+            </com.bettersleep.app.ui.GlassCardLayout>
+
+            <!-- Research Starting Points -->
+            <TextView
+                style="@style/Text.BetterSleep.Eyebrow"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:text="Research starting points" />
+
+            <com.bettersleep.app.ui.GlassCardLayout
+                android:id="@+id/cdcLinkCard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="16dp"
+                app:glassPressScale="true"
+                app:glassRadius="@dimen/radius_lg"
+                app:glassShowReflection="false"
+                app:glassShowShadow="false"
+                app:glassStrength="subtle">
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+                    <TextView
+                        style="@style/Text.BetterSleep.BodyStrong"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="CDC — About Sleep" />
+                    <TextView
+                        style="@style/Text.BetterSleep.Caption"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="cdc.gov/sleep" />
+                </LinearLayout>
+                <ImageView
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_chevron_right" />
+            </com.bettersleep.app.ui.GlassCardLayout>
+
+            <com.bettersleep.app.ui.GlassCardLayout
+                android:id="@+id/nhlbiLinkCard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="14dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="16dp"
+                app:glassPressScale="true"
+                app:glassRadius="@dimen/radius_lg"
+                app:glassShowReflection="false"
+                app:glassShowShadow="false"
+                app:glassStrength="subtle">
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+                    <TextView
+                        style="@style/Text.BetterSleep.BodyStrong"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="NHLBI — Healthy Sleep Habits" />
+                    <TextView
+                        style="@style/Text.BetterSleep.Caption"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="nhlbi.nih.gov/health/sleep-deprivation" />
+                </LinearLayout>
+                <ImageView
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_chevron_right" />
+            </com.bettersleep.app.ui.GlassCardLayout>
+
+            <TextView
+                style="@style/Text.BetterSleep.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="General education only. This app does not diagnose sleep disorders or claim one factor caused your score." />
+        </LinearLayout>
+    </ScrollView>
+
+    <include layout="@layout/view_liquid_bottom_nav" />
+</FrameLayout>

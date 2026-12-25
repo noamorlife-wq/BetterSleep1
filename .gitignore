@@ -1,0 +1,19 @@
+# Gradle & build artifacts
+.gradle/
+build/
+app/build/
+local.properties
+
+# Android Studio / IntelliJ local state
+.idea/caches/
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/deploymentTargetSelector.xml
+*.iml
+
+# Keystores & OS clutter
+*.jks
+*.keystore
+.DS_Store
+Thumbs.db

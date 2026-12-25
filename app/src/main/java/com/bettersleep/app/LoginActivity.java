@@ -12,6 +12,8 @@ import androidx.appcompat.app.AppCompatActivity;
 
 import com.bettersleep.app.auth.SessionManager;
 import com.bettersleep.app.data.UserRepository;
+import com.bettersleep.app.ui.ThemePreferences;
+import com.bettersleep.app.ui.UiChrome;
 
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
@@ -23,15 +25,22 @@ public class LoginActivity extends AppCompatActivity {
     private Button loginButton;
 
     @Override protected void onCreate(Bundle state) {
+        ThemePreferences.applySaved(this);
         super.onCreate(state);
+        UiChrome.enableEdgeToEdge(this);
         if (SessionManager.isLoggedIn(this)) { openHome(); return; }
         setContentView(R.layout.activity_login);
+        UiChrome.applySystemBarPadding(findViewById(R.id.loginScroll), true, true, 0);
+        UiChrome.animateEntrance(findViewById(R.id.loginContent));
+
         emailField = findViewById(R.id.emailField);
         passwordField = findViewById(R.id.passwordField);
         loginButton = findViewById(R.id.loginButton);
         loginButton.setOnClickListener(v -> signIn());
-        findViewById(R.id.registerLinkButton).setOnClickListener(v ->
-                startActivity(new Intent(this, RegisterActivity.class)));
+        findViewById(R.id.registerLinkButton).setOnClickListener(v -> {
+            startActivity(new Intent(this, RegisterActivity.class));
+            overridePendingTransition(android.R.anim.fade_in, android.R.anim.fade_out);
+        });
     }
 
     private void signIn() {
@@ -41,6 +50,7 @@ public class LoginActivity extends AppCompatActivity {
         final char[] password = passwordField.getText().toString().toCharArray();
         final Context app = getApplicationContext();
         loginButton.setEnabled(false);
+        loginButton.setAlpha(0.7f);
         // PBKDF2 is intentionally slow, so it runs off the UI thread.
         EXECUTOR.execute(() -> {
             UserRepository.User found = null;
@@ -58,6 +68,7 @@ public class LoginActivity extends AppCompatActivity {
             runOnUiThread(() -> {
                 if (isFinishing() || isDestroyed()) return;
                 loginButton.setEnabled(true);
+                loginButton.setAlpha(1f);
                 if (error) {
                     Toast.makeText(this, R.string.error_generic, Toast.LENGTH_LONG).show();
                 } else if (user == null) {
@@ -75,6 +86,7 @@ public class LoginActivity extends AppCompatActivity {
         Intent i = new Intent(this, HomeActivity.class);
         i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
         startActivity(i);
+        overridePendingTransition(android.R.anim.fade_in, android.R.anim.fade_out);
         finish();
     }
 }

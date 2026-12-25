@@ -2,56 +2,64 @@ package com.bettersleep.app;
 
 import android.content.SharedPreferences;
 import android.os.Bundle;
-import android.widget.ArrayAdapter;
-import android.widget.Spinner;
 import android.widget.Toast;
+
 import com.bettersleep.app.auth.SessionManager;
+import com.bettersleep.app.ui.GlassOptionPicker;
+import com.bettersleep.app.ui.UiChrome;
 
-/** Saves self-reported room context. These values are not readings from physical sensors. */
+/** Saves self-reported room context using 1-tap Warm Liquid Glass chips. */
 public class EnvironmentActivity extends BaseAuthActivity {
-    private Spinner temperature;
-    private Spinner light;
-    private Spinner noise;
-    private Spinner screen;
-    private Spinner caffeine;
-
-    @Override protected void onCreate(Bundle state) {
+    @Override
+    protected void onCreate(Bundle state) {
         super.onCreate(state);
         if (redirectIfSignedOut()) return;
         setContentView(R.layout.activity_environment);
-        temperature = setup(R.id.temperatureSpinner, new String[]{
-                "Cool (under 18°C)", "Comfortable (18–22°C)", "Warm (23–25°C)", "Hot (over 25°C)", "Not sure"});
-        light = setup(R.id.lightSpinner, new String[]{"Very dark", "A little light", "Bright / street light", "Not sure"});
-        noise = setup(R.id.noiseSpinner, new String[]{"Quiet", "Occasional noise", "Frequent noise", "Not sure"});
-        screen = setup(R.id.screenSpinner, new String[]{"No screen in last hour", "Some screen use", "Bright screen just before bed"});
-        caffeine = setup(R.id.caffeineSpinner, new String[]{"No late caffeine", "Caffeine 4–6 hours before bed", "Caffeine within 4 hours of bed", "Not sure"});
 
-        SharedPreferences preferences = getSharedPreferences(SessionManager.userScoped(this, "bettersleep_environment"), MODE_PRIVATE);
-        temperature.setSelection(preferences.getInt("temperature", 1));
-        light.setSelection(preferences.getInt("light", 0));
-        noise.setSelection(preferences.getInt("noise", 0));
-        screen.setSelection(preferences.getInt("screen", 0));
-        caffeine.setSelection(preferences.getInt("caffeine", 0));
+        UiChrome.applySystemBarPadding(findViewById(R.id.environmentScroll), true, true, 16);
+        UiChrome.animateEntrance(findViewById(R.id.environmentContent));
+        findViewById(R.id.envBackButton).setOnClickListener(v -> finish());
+
+        SharedPreferences preferences = getSharedPreferences(
+                SessionManager.userScoped(this, "bettersleep_environment"), MODE_PRIVATE);
+
+        GlassOptionPicker temperature = findViewById(R.id.temperaturePicker);
+        GlassOptionPicker light = findViewById(R.id.lightPicker);
+        GlassOptionPicker noise = findViewById(R.id.noisePicker);
+        GlassOptionPicker screen = findViewById(R.id.screenPicker);
+        GlassOptionPicker caffeine = findViewById(R.id.caffeinePicker);
+
+        temperature.setOptions(new String[]{
+                "Cool (<18°C)", "Comfy (18–22°C)", "Warm (23–25°C)", "Hot (>25°C)", "Not sure"
+        }, preferences.getInt("temperature", 1), null);
+
+        light.setOptions(new String[]{
+                "Very dark", "A little light", "Bright light", "Not sure"
+        }, preferences.getInt("light", 0), null);
+
+        noise.setOptions(new String[]{
+                "Quiet", "Occasional", "Frequent", "Not sure"
+        }, preferences.getInt("noise", 0), null);
+
+        screen.setOptions(new String[]{
+                "No screen", "Some screen", "Bright before bed"
+        }, preferences.getInt("screen", 0), null);
+
+        caffeine.setOptions(new String[]{
+                "None late", "4–6h before", "Within 4h", "Not sure"
+        }, preferences.getInt("caffeine", 0), null);
 
         findViewById(R.id.saveEnvironmentButton).setOnClickListener(v -> {
+            UiChrome.hapticTap(v);
             preferences.edit()
-                    .putInt("temperature", temperature.getSelectedItemPosition())
-                    .putInt("light", light.getSelectedItemPosition())
-                    .putInt("noise", noise.getSelectedItemPosition())
-                    .putInt("screen", screen.getSelectedItemPosition())
-                    .putInt("caffeine", caffeine.getSelectedItemPosition())
+                    .putInt("temperature", temperature.getSelectedIndex())
+                    .putInt("light", light.getSelectedIndex())
+                    .putInt("noise", noise.getSelectedIndex())
+                    .putInt("screen", screen.getSelectedIndex())
+                    .putInt("caffeine", caffeine.getSelectedIndex())
                     .apply();
             Toast.makeText(this, "Room context saved on this device", Toast.LENGTH_SHORT).show();
             finish();
         });
-    }
-
-    private Spinner setup(int viewId, String[] options) {
-        Spinner spinner = findViewById(viewId);
-        ArrayAdapter<String> adapter = new ArrayAdapter<>(this,
-                android.R.layout.simple_spinner_item, options);
-        adapter.setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item);
-        spinner.setAdapter(adapter);
-        return spinner;
     }
 }

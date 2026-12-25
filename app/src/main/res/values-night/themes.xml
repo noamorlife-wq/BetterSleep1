@@ -1,15 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <style name="Theme.BetterSleep" parent="Theme.MaterialComponents.DayNight.NoActionBar">
-        <item name="colorPrimary">@color/accent_clay</item>
-        <item name="colorPrimaryVariant">@color/night_ink</item>
-        <item name="colorSecondary">@color/accent_clay</item>
-        <item name="colorAccent">@color/accent_clay</item>
-        <item name="android:fontFamily">sans</item>
+        <item name="colorPrimary">@color/accent_primary</item>
+        <item name="colorPrimaryVariant">@color/accent_primary_pressed</item>
+        <item name="colorOnPrimary">@color/ink_on_accent</item>
+        <item name="colorSecondary">@color/accent_dusty_blue</item>
+        <item name="colorOnSecondary">@color/ink_on_accent</item>
+        <item name="colorAccent">@color/accent_primary</item>
+        <item name="colorSurface">@color/glass_surface_strong</item>
+        <item name="colorOnSurface">@color/ink_primary</item>
+        <item name="android:colorBackground">@color/canvas_top</item>
+        <item name="android:windowBackground">@color/canvas_top</item>
+        <item name="android:fontFamily">@font/manrope</item>
+        <item name="fontFamily">@font/manrope</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
         <item name="android:windowLightStatusBar">false</item>
-        <item name="android:statusBarColor">@color/night_ink</item>
-        <item name="android:navigationBarColor">@color/night_ink</item>
-        <item name="android:windowBackground">@color/night_ink</item>
-        <item name="android:colorBackground">@color/night_ink</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+        <item name="android:enforceStatusBarContrast">false</item>
+        <item name="colorControlActivated">@color/accent_primary</item>
+        <item name="colorControlHighlight">@color/ripple_soft</item>
+        <item name="android:textColorPrimary">@color/ink_primary</item>
+        <item name="android:textColorSecondary">@color/ink_secondary</item>
+        <item name="android:textColorHint">@color/ink_tertiary</item>
+        <item name="alertDialogTheme">@style/ThemeOverlay.BetterSleep.Dialog</item>
+        <item name="android:alertDialogTheme">@style/ThemeOverlay.BetterSleep.Dialog</item>
     </style>
 </resources>

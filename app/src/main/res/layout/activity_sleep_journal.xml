@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.bettersleep.app.ui.LiquidGlassBackdropView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <ScrollView
+        android:id="@+id/journalScroll"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:fillViewport="true"
+        android:overScrollMode="never">
+
+        <LinearLayout
+            android:id="@+id/journalContent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="20dp"
+            android:paddingTop="14dp"
+            android:paddingEnd="20dp"
+            android:paddingBottom="28dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+                <ImageButton
+                    android:id="@+id/journalBackButton"
+                    android:layout_width="@dimen/icon_btn_size"
+                    android:layout_height="@dimen/icon_btn_size"
+                    android:background="@drawable/bg_glass_circle"
+                    android:contentDescription="Back"
+                    android:src="@drawable/ic_arrow_back" />
+                <TextView
+                    android:id="@+id/journalDateEyebrow"
+                    style="@style/Text.BetterSleep.Eyebrow"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:text="Today" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/Text.BetterSleep.Hero"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Sleep journal" />
+
+            <TextView
+                style="@style/Text.BetterSleep.Body"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:layout_marginBottom="16dp"
+                android:text="Optional private reflection saved on this device. No diagnosis or clinical scoring." />
+
+            <com.bettersleep.app.ui.GlassCardLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="14dp"
+                android:orientation="vertical"
+                android:padding="18dp"
+                app:glassRadius="@dimen/radius_xl"
+                app:glassShowReflection="true"
+                app:glassShowShadow="true"
+                app:glassStrength="strong">
+
+                <TextView
+                    style="@style/Text.BetterSleep.BodyStrong"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="8dp"
+                    android:text="How did you feel waking up?" />
+                <com.bettersleep.app.ui.GlassOptionPicker
+                    android:id="@+id/journalMoodPicker"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp" />
+
+                <TextView
+                    style="@style/Text.BetterSleep.BodyStrong"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="8dp"
+                    android:text="Personal notes (optional)" />
+
+                <EditText
+                    android:id="@+id/journalNoteInput"
+                    android:layout_width="match_parent"
+                    android:layout_height="110dp"
+                    android:background="@drawable/auth_field"
+                    android:fontFamily="@font/manrope_400"
+                    android:gravity="top|start"
+                    android:hint="Anything that stood out about last night or your wind-down…"
+                    android:inputType="textMultiLine|textCapSentences"
+                    android:padding="14dp"
+                    android:textColor="@color/ink_primary"
+                    android:textColorHint="@color/ink_tertiary"
+                    android:textSize="14.5sp" />
+            </com.bettersleep.app.ui.GlassCardLayout>
+
+            <Button
+                android:id="@+id/saveJournalButton"
+                style="@style/Widget.BetterSleep.Button.Primary"
+                android:layout_width="match_parent"
+                android:layout_marginBottom="20dp"
+                android:text="Save journal entry" />
+
+            <TextView
+                style="@style/Text.BetterSleep.Eyebrow"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:text="Recent entries" />
+
+            <LinearLayout
+                android:id="@+id/journalHistoryContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

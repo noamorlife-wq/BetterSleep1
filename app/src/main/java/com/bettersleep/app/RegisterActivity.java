@@ -12,6 +12,8 @@ import androidx.appcompat.app.AppCompatActivity;
 
 import com.bettersleep.app.auth.SessionManager;
 import com.bettersleep.app.data.UserRepository;
+import com.bettersleep.app.ui.ThemePreferences;
+import com.bettersleep.app.ui.UiChrome;
 
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
@@ -23,8 +25,13 @@ public class RegisterActivity extends AppCompatActivity {
     private Button createButton;
 
     @Override protected void onCreate(Bundle state) {
+        ThemePreferences.applySaved(this);
         super.onCreate(state);
+        UiChrome.enableEdgeToEdge(this);
         setContentView(R.layout.activity_register);
+        UiChrome.applySystemBarPadding(findViewById(R.id.registerScroll), true, true, 0);
+        UiChrome.animateEntrance(findViewById(R.id.registerContent));
+
         nameField = findViewById(R.id.nameField);
         emailField = findViewById(R.id.emailField);
         passwordField = findViewById(R.id.passwordField);
@@ -32,6 +39,7 @@ public class RegisterActivity extends AppCompatActivity {
         createButton = findViewById(R.id.createButton);
         createButton.setOnClickListener(v -> register());
         findViewById(R.id.backButton).setOnClickListener(v -> finish());
+        findViewById(R.id.registerTopBack).setOnClickListener(v -> finish());
     }
 
     private void register() {
@@ -46,6 +54,7 @@ public class RegisterActivity extends AppCompatActivity {
         final char[] passwordChars = password.toCharArray();
         final Context app = getApplicationContext();
         createButton.setEnabled(false);
+        createButton.setAlpha(0.7f);
         EXECUTOR.execute(() -> {
             long newId = -1L;
             boolean taken = false;
@@ -65,6 +74,7 @@ public class RegisterActivity extends AppCompatActivity {
             runOnUiThread(() -> {
                 if (isFinishing() || isDestroyed()) return;
                 createButton.setEnabled(true);
+                createButton.setAlpha(1f);
                 if (emailTaken) {
                     emailField.setError(getString(R.string.error_email_taken));
                 } else if (error || id <= 0) {
@@ -74,6 +84,7 @@ public class RegisterActivity extends AppCompatActivity {
                     Intent i = new Intent(this, HomeActivity.class);
                     i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
                     startActivity(i);
+                    overridePendingTransition(android.R.anim.fade_in, android.R.anim.fade_out);
                     finish();
                 }
             });

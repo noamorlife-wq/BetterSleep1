@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="GlassCardLayout">
+        <attr name="glassRadius" format="dimension" />
+        <attr name="glassStrength" format="enum">
+            <enum name="subtle" value="0" />
+            <enum name="regular" value="1" />
+            <enum name="strong" value="2" />
+            <enum name="elevated" value="3" />
+        </attr>
+        <attr name="glassTint" format="color" />
+        <attr name="glassShowShadow" format="boolean" />
+        <attr name="glassShowReflection" format="boolean" />
+        <attr name="glassPressScale" format="boolean" />
+    </declare-styleable>
+</resources>

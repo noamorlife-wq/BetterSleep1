@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ==========================================================
+         Warm Liquid Glass × Gen Z Wellness — DARK THEME TOKENS
+         Foundation: Warm twilight plum-espresso, champagne dusk
+         Accents: Luminous dusty blue, soft periwinkle, lavender, peach
+         All text pairings verified for WCAG 2.2 AA (>= 4.5:1)
+         ========================================================== -->
+
+    <!-- Backdrop Canvas Gradient -->
+    <color name="canvas_top">#14121B</color>
+    <color name="canvas_mid">#1C1824</color>
+    <color name="canvas_bottom">#231B22</color>
+
+    <!-- Ambient Liquid Orbs -->
+    <color name="orb_peach">#593327</color>
+    <color name="orb_dusty_blue">#2D416E</color>
+    <color name="orb_lavender">#3E3361</color>
+    <color name="orb_champagne">#52402A</color>
+    <color name="orb_periwinkle">#263656</color>
+
+    <!-- Layered Translucent Smoked Glass Surfaces -->
+    <color name="glass_surface_strong">#CC262231</color>
+    <color name="glass_surface">#A82C2738</color>
+    <color name="glass_surface_subtle">#73352F42</color>
+    <color name="glass_surface_elevated">#E02E293B</color>
+    <color name="glass_surface_nav">#E624202F</color>
+    <color name="glass_input_bg">#9E1E1B28</color>
+
+    <!-- Specular Borders, Highlights & Soft Ambient Shadows -->
+    <color name="glass_border_strong">#66FFF4E6</color>
+    <color name="glass_border">#42FFF4E6</color>
+    <color name="glass_border_subtle">#26EADAC6</color>
+    <color name="glass_reflection_top">#33FFF4E6</color>
+    <color name="glass_reflection_mid">#0DFFF4E6</color>
+    <color name="glass_shadow">#7307050B</color>
+    <color name="divider_glass">#29FAF3EA</color>
+
+    <!-- Semantic Typography Inks (WCAG AA+) -->
+    <color name="ink_primary">#FAF3EA</color>
+    <color name="ink_secondary">#D5CABF</color>
+    <color name="ink_tertiary">#B3A79E</color>
+    <color name="ink_on_accent">#13111A</color>
+    <color name="ink_on_peach">#221510</color>
+    <color name="ink_logo_stroke">#FAF3EA</color>
+
+    <!-- Brand & Functional Accents -->
+    <color name="accent_primary">#A8BAF5</color>
+    <color name="accent_primary_pressed">#90A5EC</color>
+    <color name="accent_primary_soft">#313F69</color>
+    <color name="accent_dusty_blue">#90ACDC</color>
+    <color name="accent_lavender">#BCB0E6</color>
+    <color name="accent_peach">#ECB090</color>
+    <color name="accent_peach_soft">#4A3229</color>
+    <color name="accent_sage">#95CCB4</color>
+    <color name="accent_sage_soft">#243E35</color>
+    <color name="accent_danger">#F0989C</color>
+    <color name="accent_danger_soft">#4A262B</color>
+
+    <!-- Score Ring & Chart Gradients -->
+    <color name="ring_track">#38FAF3EA</color>
+    <color name="ring_start">#F2B899</color>
+    <color name="ring_mid">#B9ACE6</color>
+    <color name="ring_end">#9BB2F5</color>
+    <color name="chart_fill_top">#5990ACDC</color>
+    <color name="chart_fill_bottom">#003E3361</color>
+    <color name="chart_grid">#29FAF3EA</color>
+    <color name="chart_node_border">#1E1B28</color>
+
+    <!-- Active Pill / Button Fills -->
+    <color name="pill_active_fill">#A8BAF5</color>
+    <color name="pill_active_text">#13111A</color>
+    <color name="pill_inactive_fill">#8F2C2738</color>
+    <color name="pill_inactive_border">#3DFFF4E6</color>
+    <color name="nav_indicator">#33A8BAF5</color>
+    <color name="ripple_soft">#2EFAF3EA</color>
+
+    <!-- Legacy aliases -->
+    <color name="soft_cream">@color/canvas_top</color>
+    <color name="warm_beige">@color/glass_surface</color>
+    <color name="sand">@color/glass_border_subtle</color>
+    <color name="taupe">@color/ink_tertiary</color>
+    <color name="mushroom_brown">@color/ink_secondary</color>
+    <color name="soft_charcoal">@color/ink_primary</color>
+    <color name="accent_clay">@color/accent_primary</color>
+    <color name="pure_white">@color/glass_surface_elevated</color>
+    <color name="night_ink">@color/canvas_top</color>
+</resources>

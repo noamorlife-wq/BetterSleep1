@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.bettersleep.app.ui.LiquidGlassBackdropView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <ScrollView
+        android:id="@+id/onboardingScroll"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:fillViewport="true"
+        android:overScrollMode="never">
+
+        <LinearLayout
+            android:id="@+id/onboardingContent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="20dp"
+            android:paddingTop="14dp"
+            android:paddingEnd="20dp"
+            android:paddingBottom="28dp">
+
+            <!-- Top Progress Bar Header -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="14dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+                <ImageButton
+                    android:id="@+id/onboardingBackBtn"
+                    android:layout_width="@dimen/icon_btn_size"
+                    android:layout_height="@dimen/icon_btn_size"
+                    android:background="@drawable/bg_glass_circle"
+                    android:contentDescription="Back"
+                    android:src="@drawable/ic_arrow_back" />
+                <TextView
+                    android:id="@+id/onboardingStepLabel"
+                    style="@style/Text.BetterSleep.Eyebrow"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:layout_weight="1"
+                    android:text="Step 1 of 5" />
+                <TextView
+                    android:id="@+id/onboardingSkipBtn"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/manrope_700"
+                    android:padding="8dp"
+                    android:text="Skip"
+                    android:textColor="@color/ink_secondary"
+                    android:textSize="13sp" />
+            </LinearLayout>
+
+            <ProgressBar
+                android:id="@+id/onboardingProgress"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="6dp"
+                android:layout_marginBottom="20dp"
+                android:max="5"
+                android:progress="1"
+                android:progressBackgroundTint="@color/ring_track"
+                android:progressTint="@color/accent_primary" />
+
+            <!-- Dynamic Step Header -->
+            <TextView
+                android:id="@+id/onboardingTitle"
+                style="@style/Text.BetterSleep.Hero"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Welcome to BetterSleep" />
+
+            <TextView
+                android:id="@+id/onboardingSubtitle"
+                style="@style/Text.BetterSleep.Body"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:layout_marginBottom="18dp"
+                android:text="A quick, private setup so your guidance matches your age and rhythm." />
+
+            <!-- Step Container -->
+            <com.bettersleep.app.ui.GlassCardLayout
+                android:id="@+id/onboardingCard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="18dp"
+                android:orientation="vertical"
+                android:padding="20dp"
+                app:glassRadius="@dimen/radius_xl"
+                app:glassShowReflection="true"
+                app:glassShowShadow="true"
+                app:glassStrength="strong">
+
+                <!-- STEP 1: Age + Goal + Learning Style -->
+                <LinearLayout
+                    android:id="@+id/step1Container"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+                    <TextView
+                        style="@style/Text.BetterSleep.BodyStrong"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="8dp"
+                        android:text="Age range (for AASM/CDC sleep targets)" />
+                    <com.bettersleep.app.ui.GlassOptionPicker
+                        android:id="@+id/onbAgePicker"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="16dp" />
+                    <TextView
+                        style="@style/Text.BetterSleep.BodyStrong"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="8dp"
+                        android:text="Primary sleep goal" />
+                    <com.bettersleep.app.ui.GlassOptionPicker
+                        android:id="@+id/onbGoalPicker"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="16dp" />
+                    <TextView
+                        style="@style/Text.BetterSleep.BodyStrong"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="8dp"
+                        android:text="How do you prefer to learn?" />
+                    <com.bettersleep.app.ui.GlassOptionPicker
+                        android:id="@+id/onbLearningPicker"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content" />
+                </LinearLayout>
+
+                <!-- STEP 2: Rhythm & Schedule (Adaptive weekend branch) -->
+                <LinearLayout
+                    android:id="@+id/step2Container"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+                    <TextView
+                        style="@style/Text.BetterSleep.BodyStrong"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="8dp"
+                        android:text="Typical daily schedule" />
+                    <com.bettersleep.app.ui.GlassOptionPicker
+                        android:id="@+id/onbSchedulePicker"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="14dp" />
+                    <TextView
+                        style="@style/Text.BetterSleep.BodyStrong"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="8dp"
+                        android:text="Does your weekend schedule shift?" />
+                    <com.bettersleep.app.ui.GlassOptionPicker
+                        android:id="@+id/onbWeekendPicker"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="14dp" />
+                    <LinearLayout
+                        android:id="@+id/onbWeekendFollowUp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:visibility="gone">
+                        <TextView
+                            style="@style/Text.BetterSleep.Caption"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="10dp"
+                            android:text="That's common! We'll track weekday vs. weekend drift gently — no guilt."
+                            android:textColor="@color/accent_primary" />
+                    </LinearLayout>
+                    <TextView
+                        style="@style/Text.BetterSleep.BodyStrong"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="8dp"
+                        android:text="Approximate sleep duration" />
+                    <com.bettersleep.app.ui.GlassOptionPicker
+                        android:id="@+id/onbDurationPicker"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content" />
+                </LinearLayout>
+
+                <!-- STEP 3: Sleep Experience (Adaptive clinical care note) -->
+                <LinearLayout
+                    android:id="@+id/step3Container"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+                    <TextView
+                        style="@style/Text.BetterSleep.BodyStrong"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="8dp"
+                        android:text="How do mornings usually feel?" />
+                    <com.bettersleep.app.ui.GlassOptionPicker
+                        android:id="@+id/onbMorningPicker"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="16dp" />
+                    <TextView
+                        style="@style/Text.BetterSleep.BodyStrong"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="8dp"
+                        android:text="Remembered nighttime awakenings (self-report)" />
+                    <com.bettersleep.app.ui.GlassOptionPicker
+                        android:id="@+id/onbAwakeningsPicker"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="14dp" />
+                    <TextView
+                        android:id="@+id/onbCareFollowUp"
+                        style="@style/Text.BetterSleep.Caption"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/bg_badge_soft"
+                        android:padding="12dp"
+                        android:text="Frequent awakenings can have many causes. BetterSleep offers education only — if this persists, consider talking with a healthcare provider."
+                        android:textColor="@color/ink_primary"
+                        android:visibility="gone" />
+                </LinearLayout>
+
+                <!-- STEP 4: Evening Habits & Tracking Preferences -->
+                <LinearLayout
+                    android:id="@+id/step4Container"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+                    <TextView
+                        style="@style/Text.BetterSleep.BodyStrong"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="8dp"
+                        android:text="Evening screen habits" />
+                    <com.bettersleep.app.ui.GlassOptionPicker
+                        android:id="@+id/onbScreenPicker"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="14dp" />
+                    <TextView
+                        style="@style/Text.BetterSleep.BodyStrong"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="8dp"
+                        android:text="Caffeine habits (optional)" />
+                    <com.bettersleep.app.ui.GlassOptionPicker
+                        android:id="@+id/onbCaffeinePicker"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="14dp" />
+                    <TextView
+                        style="@style/Text.BetterSleep.BodyStrong"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="8dp"
+                        android:text="How do you prefer to track sleep?" />
+                    <com.bettersleep.app.ui.GlassOptionPicker
+                        android:id="@+id/onbWearablePicker"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="14dp" />
+                    <TextView
+                        style="@style/Text.BetterSleep.BodyStrong"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="8dp"
+                        android:text="Optional sleep journaling?" />
+                    <com.bettersleep.app.ui.GlassOptionPicker
+                        android:id="@+id/onbJournalPicker"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content" />
+                </LinearLayout>
+
+                <!-- STEP 5: Editable Summary & Starting Plan -->
+                <LinearLayout
+                    android:id="@+id/step5Container"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+                    <TextView
+                        android:id="@+id/onbSummaryText"
+                        style="@style/Text.BetterSleep.Body"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:lineSpacingExtra="6dp"
+                        android:textColor="@color/ink_primary" />
+                </LinearLayout>
+            </com.bettersleep.app.ui.GlassCardLayout>
+
+            <Button
+                android:id="@+id/onboardingNextBtn"
+                style="@style/Widget.BetterSleep.Button.Primary"
+                android:layout_width="match_parent"
+                android:text="Continue" />
+
+            <TextView
+                style="@style/Text.BetterSleep.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:gravity="center"
+                android:text="All answers stay strictly on this device. Starting recommendations are educational — not medical assessments." />
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

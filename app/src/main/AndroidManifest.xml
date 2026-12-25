@@ -39,5 +39,11 @@
         <activity android:name=".ResultActivity" android:exported="false" />
         <activity android:name=".QuestionnaireActivity" android:exported="false" />
         <activity android:name=".HomeActivity" android:exported="false" />
+        <!-- Phase 2–4 Screens -->
+        <activity android:name=".presentation.library.ScienceLibraryActivity" android:exported="false" />
+        <activity android:name=".presentation.library.ArticleDetailActivity" android:exported="false" />
+        <activity android:name=".presentation.onboarding.OnboardingActivity" android:exported="false" />
+        <activity android:name=".presentation.history.SessionDetailActivity" android:exported="false" />
+        <activity android:name=".presentation.journal.SleepJournalActivity" android:exported="false" />
     </application>
 </manifest>

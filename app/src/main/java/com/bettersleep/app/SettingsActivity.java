@@ -5,31 +5,64 @@ import android.net.Uri;
 import android.os.Bundle;
 import android.widget.TextView;
 import android.widget.Toast;
-import android.app.AlertDialog;
 
 import androidx.activity.result.ActivityResultLauncher;
+import androidx.appcompat.app.AlertDialog;
 import androidx.health.connect.client.PermissionController;
 
 import com.bettersleep.app.auth.SessionManager;
 import com.bettersleep.app.data.SleepHistoryStore;
 import com.bettersleep.app.health.HealthConnectBridge;
 import com.bettersleep.app.health.HealthConnectSync;
+import com.bettersleep.app.ui.GlassOptionPicker;
+import com.bettersleep.app.ui.LiquidBottomNav;
+import com.bettersleep.app.ui.ThemePreferences;
+import com.bettersleep.app.ui.UiChrome;
 
 import java.util.Collections;
 import java.util.Set;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
+/** Warm Liquid Glass settings, appearance switcher, Health Connect, and local data controls. */
 public class SettingsActivity extends BaseAuthActivity {
     private final ExecutorService executor = Executors.newSingleThreadExecutor();
     private TextView status;
+    private TextView healthBadge;
     private ActivityResultLauncher<Set<String>> permissionLauncher;
 
-    @Override protected void onCreate(Bundle state) {
+    @Override
+    protected void onCreate(Bundle state) {
         super.onCreate(state);
         if (redirectIfSignedOut()) return;
         setContentView(R.layout.activity_settings);
+
+        UiChrome.applySystemBarPadding(findViewById(R.id.settingsScroll), true, true, 92);
+        LiquidBottomNav.attach(this, findViewById(R.id.liquidBottomNav), LiquidBottomNav.Tab.SETTINGS);
+        UiChrome.animateEntrance(findViewById(R.id.settingsContent));
+
         status = findViewById(R.id.accountStatus);
+        healthBadge = findViewById(R.id.healthBadge);
+
+        String fullName = SessionManager.getFullName(this);
+        TextView profileName = findViewById(R.id.profileNameText);
+        TextView profileInitials = findViewById(R.id.profileInitials);
+        if (fullName != null && !fullName.trim().isEmpty()) {
+            profileName.setText(fullName.trim());
+            String[] parts = fullName.trim().split("\\s+");
+            String initials = parts.length >= 2
+                    ? ("" + parts[0].charAt(0) + parts[parts.length - 1].charAt(0)).toUpperCase()
+                    : fullName.trim().substring(0, Math.min(2, fullName.trim().length())).toUpperCase();
+            profileInitials.setText(initials);
+        }
+
+        // Appearance selector (System / Light / Dark)
+        GlassOptionPicker themePicker = findViewById(R.id.themeModePicker);
+        themePicker.setOptions(new String[]{"System", "Light glass", "Dark glass"},
+                ThemePreferences.getMode(this), mode -> {
+                    ThemePreferences.setMode(this, mode);
+                });
+
         permissionLauncher = registerForActivityResult(
                 PermissionController.createRequestPermissionResultContract(), granted -> {
                     HealthConnectSync.setPermissionSeen(this, true);
@@ -55,12 +88,20 @@ public class SettingsActivity extends BaseAuthActivity {
                     int deleted = SleepHistoryStore.deleteHealthConnectSessions(this);
                     Toast.makeText(this, "Deleted " + deleted + " imported records.", Toast.LENGTH_LONG).show();
                 }).show());
-        findViewById(R.id.databaseButton).setOnClickListener(v -> startActivity(new Intent(this, DatabaseActivity.class)));
+        findViewById(R.id.databaseButton).setOnClickListener(v -> {
+            UiChrome.hapticTap(v);
+            startActivity(new Intent(this, DatabaseActivity.class));
+        });
+        findViewById(R.id.editProfileButton).setOnClickListener(v -> {
+            UiChrome.hapticTap(v);
+            startActivity(new Intent(this, com.bettersleep.app.presentation.onboarding.OnboardingActivity.class));
+        });
         findViewById(R.id.signOutButton).setOnClickListener(v -> {
             SessionManager.clear(this);
             Intent intent = new Intent(this, LoginActivity.class);
             intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
             startActivity(intent);
+            overridePendingTransition(android.R.anim.fade_in, android.R.anim.fade_out);
             finish();
         });
         refreshStatus();
@@ -133,12 +174,19 @@ public class SettingsActivity extends BaseAuthActivity {
     }
 
     private void refreshStatus() {
-        String connection;
         int sdk = HealthConnectBridge.sdkStatus(this);
-        if (sdk != HealthConnectBridge.STATUS_AVAILABLE) connection = "Health Connect: unavailable or needs an update";
-        else connection = "Health Connect: " + (HealthConnectSync.isConnected(this) ? "connected (permission state will be rechecked before use)" : "not connected");
-        status.setText("Local account: " + (SessionManager.getUserId(this) > 0 ? SessionManager.getFullName(this) : "device-only / no signed-in account") +
-                "\nStorage: SQLite database on this device\n" + connection +
-                "\nRoom sensors: manual demo values\nCloud sync: not configured\n\nHealth data is stored locally only.");
+        String connection;
+        if (sdk != HealthConnectBridge.STATUS_AVAILABLE) {
+            connection = "Health Connect: unavailable or needs an update";
+            healthBadge.setText("Unavailable");
+        } else if (HealthConnectSync.isConnected(this)) {
+            connection = "Health Connect: connected (rechecked before sync)";
+            healthBadge.setText("Connected");
+        } else {
+            connection = "Health Connect: not connected";
+            healthBadge.setText("Not connected");
+        }
+        status.setText("Storage: SQLite database on this device\n" + connection
+                + "\nRoom sensors: manual demo values  ·  Cloud sync: off");
     }
 }

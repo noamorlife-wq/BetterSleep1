@@ -1,16 +1,27 @@
 package com.bettersleep.app;
 
 import android.content.Intent;
+import android.os.Bundle;
 
+import androidx.annotation.Nullable;
 import androidx.appcompat.app.AppCompatActivity;
 
 import com.bettersleep.app.auth.SessionManager;
+import com.bettersleep.app.ui.ThemePreferences;
+import com.bettersleep.app.ui.UiChrome;
 
 /**
  * Base class for every screen that needs a signed-in local account.
- * Call {@code if (redirectIfSignedOut()) return;} right after {@code super.onCreate(...)}.
+ * Applies the saved appearance mode and edge-to-edge Warm Liquid Glass chrome.
  */
 public abstract class BaseAuthActivity extends AppCompatActivity {
+    @Override
+    protected void onCreate(@Nullable Bundle savedInstanceState) {
+        ThemePreferences.applySaved(this);
+        super.onCreate(savedInstanceState);
+        UiChrome.enableEdgeToEdge(this);
+    }
+
     /** Sends the user to the login screen when there is no active session. Returns true if it redirected. */
     protected boolean redirectIfSignedOut() {
         if (SessionManager.isLoggedIn(this)) return false;

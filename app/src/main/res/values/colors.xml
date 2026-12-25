@@ -1,12 +1,88 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="soft_cream">#151716</color>
-    <color name="warm_beige">#30332F</color>
-    <color name="sand">#444941</color>
-    <color name="taupe">#8B9385</color>
-    <color name="mushroom_brown">#B9BBB5</color>
-    <color name="soft_charcoal">#F2F0E9</color>
-    <color name="accent_clay">#C5E86C</color>
-    <color name="pure_white">#171914</color>
-    <color name="night_ink">#151716</color>
+    <!-- ==========================================================
+         Warm Liquid Glass × Gen Z Wellness — LIGHT THEME TOKENS
+         Foundation: Warm ivory, champagne, cream, soft peach, sand
+         Accents: Dusty blue, blue-indigo, subtle lavender
+         All text pairings verified for WCAG 2.2 AA (>= 4.5:1)
+         ========================================================== -->
+
+    <!-- Backdrop Canvas Gradient -->
+    <color name="canvas_top">#FBF5EC</color>
+    <color name="canvas_mid">#F5E8DA</color>
+    <color name="canvas_bottom">#EFE1D8</color>
+
+    <!-- Ambient Liquid Orbs (soft color fields refracted through glass) -->
+    <color name="orb_peach">#F7C7A5</color>
+    <color name="orb_dusty_blue">#B3C9EA</color>
+    <color name="orb_lavender">#D2C5EE</color>
+    <color name="orb_champagne">#EDD7B2</color>
+    <color name="orb_periwinkle">#C2D0EA</color>
+
+    <!-- Layered Translucent Glass Surfaces -->
+    <color name="glass_surface_strong">#D9FFFBF6</color>
+    <color name="glass_surface">#BAFFF9F1</color>
+    <color name="glass_surface_subtle">#8CFFF6EC</color>
+    <color name="glass_surface_elevated">#EBFFFFFF</color>
+    <color name="glass_surface_nav">#E6FFFBF5</color>
+    <color name="glass_input_bg">#C7FFFFFF</color>
+
+    <!-- Specular Borders, Highlights & Soft Ambient Shadows -->
+    <color name="glass_border_strong">#E0FFFFFF</color>
+    <color name="glass_border">#A6FFFFFF</color>
+    <color name="glass_border_subtle">#3D7D6957</color>
+    <color name="glass_reflection_top">#C7FFFFFF</color>
+    <color name="glass_reflection_mid">#29FFFFFF</color>
+    <color name="glass_shadow">#246E5A46</color>
+    <color name="divider_glass">#296B5849</color>
+
+    <!-- Semantic Typography Inks (WCAG AA+) -->
+    <color name="ink_primary">#1F1D2B</color>
+    <color name="ink_secondary">#4C4759</color>
+    <color name="ink_tertiary">#655E70</color>
+    <color name="ink_on_accent">#FFFFFF</color>
+    <color name="ink_on_peach">#2E1E17</color>
+    <color name="ink_logo_stroke">#1F1D2B</color>
+
+    <!-- Brand & Functional Accents -->
+    <color name="accent_primary">#43529A</color>
+    <color name="accent_primary_pressed">#34407E</color>
+    <color name="accent_primary_soft">#E1E7F9</color>
+    <color name="accent_dusty_blue">#5E7AB0</color>
+    <color name="accent_lavender">#8274B3</color>
+    <color name="accent_peach">#C97B59</color>
+    <color name="accent_peach_soft">#FAE3D6</color>
+    <color name="accent_sage">#3D7561</color>
+    <color name="accent_sage_soft">#DCEEE6</color>
+    <color name="accent_danger">#A8383E</color>
+    <color name="accent_danger_soft">#F9E1E2</color>
+
+    <!-- Score Ring & Chart Gradients -->
+    <color name="ring_track">#2E5D5046</color>
+    <color name="ring_start">#E69D7C</color>
+    <color name="ring_mid">#8B7FC0</color>
+    <color name="ring_end">#43529A</color>
+    <color name="chart_fill_top">#595E7AB0</color>
+    <color name="chart_fill_bottom">#00D2C5EE</color>
+    <color name="chart_grid">#225E5146</color>
+    <color name="chart_node_border">#FFFFFF</color>
+
+    <!-- Active Pill / Button Fills -->
+    <color name="pill_active_fill">#43529A</color>
+    <color name="pill_active_text">#FFFFFF</color>
+    <color name="pill_inactive_fill">#9EFFF9F1</color>
+    <color name="pill_inactive_border">#99FFFFFF</color>
+    <color name="nav_indicator">#2643529A</color>
+    <color name="ripple_soft">#2243529A</color>
+
+    <!-- Legacy aliases kept for compatibility -->
+    <color name="soft_cream">@color/canvas_top</color>
+    <color name="warm_beige">@color/glass_surface</color>
+    <color name="sand">@color/glass_border_subtle</color>
+    <color name="taupe">@color/ink_tertiary</color>
+    <color name="mushroom_brown">@color/ink_secondary</color>
+    <color name="soft_charcoal">@color/ink_primary</color>
+    <color name="accent_clay">@color/accent_primary</color>
+    <color name="pure_white">@color/glass_surface_elevated</color>
+    <color name="night_ink">@color/canvas_top</color>
 </resources>

@@ -1,1 +1,261 @@
-<?xml version="1.0" encoding="utf-8"?><ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/soft_cream"><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp"><TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="THE ROOM AROUND YOU" android:textSize="10sp" android:letterSpacing="0.14" android:textColor="@color/mushroom_brown" android:layout_marginBottom="10dp"/><TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Your bedroom is part of the story." android:textSize="29sp" android:fontFamily="serif" android:textColor="@color/soft_charcoal" android:layout_marginBottom="10dp"/><TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="For now, these are self-reported room conditions, not live sensor readings. Later, BLE sensors can replace these estimates." android:textSize="14sp" android:textColor="@color/mushroom_brown" android:lineSpacingExtra="4dp" android:layout_marginBottom="22dp"/><TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Room temperature" android:textStyle="bold" android:textColor="@color/soft_charcoal"/><Spinner android:id="@+id/temperatureSpinner" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginBottom="14dp"/><TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Light in the room" android:textStyle="bold" android:textColor="@color/soft_charcoal"/><Spinner android:id="@+id/lightSpinner" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginBottom="14dp"/><TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Noise overnight" android:textStyle="bold" android:textColor="@color/soft_charcoal"/><Spinner android:id="@+id/noiseSpinner" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginBottom="14dp"/><TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Screens before bed" android:textStyle="bold" android:textColor="@color/soft_charcoal"/><Spinner android:id="@+id/screenSpinner" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginBottom="14dp"/><TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Caffeine timing" android:textStyle="bold" android:textColor="@color/soft_charcoal"/><Spinner android:id="@+id/caffeineSpinner" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginBottom="22dp"/><Button android:id="@+id/saveEnvironmentButton" android:layout_width="match_parent" android:layout_height="56dp" android:text="Save room context" android:textAllCaps="false" android:backgroundTint="@color/accent_clay" android:textColor="#171914"/></LinearLayout></ScrollView>
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.bettersleep.app.ui.LiquidGlassBackdropView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <ScrollView
+        android:id="@+id/environmentScroll"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:fillViewport="true"
+        android:overScrollMode="never">
+
+        <LinearLayout
+            android:id="@+id/environmentContent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="20dp"
+            android:paddingTop="14dp"
+            android:paddingEnd="20dp"
+            android:paddingBottom="28dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="18dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+                <ImageButton
+                    android:id="@+id/envBackButton"
+                    android:layout_width="@dimen/icon_btn_size"
+                    android:layout_height="@dimen/icon_btn_size"
+                    android:background="@drawable/bg_glass_circle"
+                    android:contentDescription="Back"
+                    android:src="@drawable/ic_arrow_back" />
+                <TextView
+                    style="@style/Text.BetterSleep.Eyebrow"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:text="Room &amp; environment" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/Text.BetterSleep.Hero"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Your bedroom is part of the story." />
+
+            <TextView
+                style="@style/Text.BetterSleep.Body"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:layout_marginBottom="18dp"
+                android:text="Self-reported room context saved locally — not live hardware sensor readings." />
+
+            <!-- Temperature -->
+            <com.bettersleep.app.ui.GlassCardLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:orientation="vertical"
+                android:padding="18dp"
+                app:glassRadius="@dimen/radius_lg"
+                app:glassShowReflection="true"
+                app:glassShowShadow="true"
+                app:glassStrength="strong">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+                    <ImageView
+                        android:layout_width="18dp"
+                        android:layout_height="18dp"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_thermometer"
+                        app:tint="@color/accent_peach" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:fontFamily="@font/plus_jakarta_sans_600"
+                        android:text="Room temperature"
+                        android:textColor="@color/ink_primary"
+                        android:textSize="15.5sp" />
+                </LinearLayout>
+                <com.bettersleep.app.ui.GlassOptionPicker
+                    android:id="@+id/temperaturePicker"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+            </com.bettersleep.app.ui.GlassCardLayout>
+
+            <!-- Light -->
+            <com.bettersleep.app.ui.GlassCardLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:orientation="vertical"
+                android:padding="18dp"
+                app:glassRadius="@dimen/radius_lg"
+                app:glassShowReflection="true"
+                app:glassShowShadow="true"
+                app:glassStrength="strong">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+                    <ImageView
+                        android:layout_width="18dp"
+                        android:layout_height="18dp"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_sun"
+                        app:tint="@color/accent_lavender" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:fontFamily="@font/plus_jakarta_sans_600"
+                        android:text="Light in the room"
+                        android:textColor="@color/ink_primary"
+                        android:textSize="15.5sp" />
+                </LinearLayout>
+                <com.bettersleep.app.ui.GlassOptionPicker
+                    android:id="@+id/lightPicker"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+            </com.bettersleep.app.ui.GlassCardLayout>
+
+            <!-- Noise -->
+            <com.bettersleep.app.ui.GlassCardLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:orientation="vertical"
+                android:padding="18dp"
+                app:glassRadius="@dimen/radius_lg"
+                app:glassShowReflection="true"
+                app:glassShowShadow="true"
+                app:glassStrength="strong">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+                    <ImageView
+                        android:layout_width="18dp"
+                        android:layout_height="18dp"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_noise"
+                        app:tint="@color/accent_dusty_blue" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:fontFamily="@font/plus_jakarta_sans_600"
+                        android:text="Noise overnight"
+                        android:textColor="@color/ink_primary"
+                        android:textSize="15.5sp" />
+                </LinearLayout>
+                <com.bettersleep.app.ui.GlassOptionPicker
+                    android:id="@+id/noisePicker"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+            </com.bettersleep.app.ui.GlassCardLayout>
+
+            <!-- Screens -->
+            <com.bettersleep.app.ui.GlassCardLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:orientation="vertical"
+                android:padding="18dp"
+                app:glassRadius="@dimen/radius_lg"
+                app:glassShowReflection="true"
+                app:glassShowShadow="true"
+                app:glassStrength="strong">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+                    <ImageView
+                        android:layout_width="18dp"
+                        android:layout_height="18dp"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_screen"
+                        app:tint="@color/accent_primary" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:fontFamily="@font/plus_jakarta_sans_600"
+                        android:text="Screens before bed"
+                        android:textColor="@color/ink_primary"
+                        android:textSize="15.5sp" />
+                </LinearLayout>
+                <com.bettersleep.app.ui.GlassOptionPicker
+                    android:id="@+id/screenPicker"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+            </com.bettersleep.app.ui.GlassCardLayout>
+
+            <!-- Caffeine -->
+            <com.bettersleep.app.ui.GlassCardLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20dp"
+                android:orientation="vertical"
+                android:padding="18dp"
+                app:glassRadius="@dimen/radius_lg"
+                app:glassShowReflection="true"
+                app:glassShowShadow="true"
+                app:glassStrength="strong">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+                    <ImageView
+                        android:layout_width="18dp"
+                        android:layout_height="18dp"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_coffee"
+                        app:tint="@color/accent_sage" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:fontFamily="@font/plus_jakarta_sans_600"
+                        android:text="Caffeine timing"
+                        android:textColor="@color/ink_primary"
+                        android:textSize="15.5sp" />
+                </LinearLayout>
+                <com.bettersleep.app.ui.GlassOptionPicker
+                    android:id="@+id/caffeinePicker"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+            </com.bettersleep.app.ui.GlassCardLayout>
+
+            <Button
+                android:id="@+id/saveEnvironmentButton"
+                style="@style/Widget.BetterSleep.Button.Primary"
+                android:layout_width="match_parent"
+                android:text="Save room context" />
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

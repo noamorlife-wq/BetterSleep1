@@ -1,0 +1,270 @@
+{
+  "contentVersion": 1,
+  "reviewedDate": "2026-12-25",
+  "articles": [
+    {
+      "id": "art_duration_age",
+      "category": "Foundations",
+      "title": "How much sleep do you really need?",
+      "summary": "Sleep needs shift across life stages. Learn the AASM and CDC recommended ranges instead of chasing one rigid number.",
+      "body": "Major sleep medicine groups agree there is no single universal sleep target for everyone. Individual biology, daily recovery demands, and age all matter.\n\n• Teenagers (13–17 years): 8–10 hours per 24 hours.\n• Adults (18–60 years): 7 or more hours regularly.\n• Older adults (61–64 years): 7–9 hours; 65+: 7–8 hours.\n\nRegularly sleeping below these ranges is associated with reduced daytime alertness and attention, mood changes, and higher long-term cardiometabolic risks. More is not always better either—if you consistently sleep far beyond your range and still feel unrefreshed, consider discussing it with a healthcare professional.",
+      "evidenceTier": "A_GUIDELINE",
+      "population": "Healthy children, teens, adults, and older adults",
+      "associationNote": "Consensus synthesis of observational cohorts and experimental sleep-restriction studies",
+      "limitations": "Population ranges guide healthy habits; individual genetic and health needs vary.",
+      "publishedDate": "2015–2024",
+      "readingMinutes": 3,
+      "isMyth": false,
+      "citations": [
+        { "org": "AASM / SRS (Watson et al., 2015)", "title": "Recommended Amount of Sleep for a Healthy Adult", "url": "https://pubmed.ncbi.nlm.nih.gov/26094921/" },
+        { "org": "AASM (Paruthi et al., 2016)", "title": "Pediatric Sleep Duration Consensus", "url": "https://pubmed.ncbi.nlm.nih.gov/27250809/" },
+        { "org": "CDC (2024)", "title": "About Sleep", "url": "https://www.cdc.gov/sleep/" }
+      ]
+    },
+    {
+      "id": "art_stages_cycles",
+      "category": "Biology",
+      "title": "Sleep stages & 90-minute cycles",
+      "summary": "What happens during light sleep (N1/N2), deep sleep (N3), and REM—and why cycles naturally repeat.",
+      "body": "Throughout the night, your brain moves through alternating phases of Non-REM (N1, N2, N3) and REM sleep roughly every 90 minutes, repeating 4 to 6 times.\n\n• N1 (Light transition): Easy to wake; heart rate and breathing begin to slow.\n• N2 (Core light sleep): Makes up the largest share of sleep; includes brief brain-wave bursts called sleep spindles.\n• N3 (Deep / slow-wave sleep): Restorative stage linked to physical recovery, immune function, and lower heart rate.\n• REM sleep: Active dreaming stage important for memory consolidation, learning, and emotional processing.\n\nEarly cycles typically contain more deep sleep, while later cycles near morning tend to have longer REM periods.",
+      "evidenceTier": "A_GUIDELINE",
+      "population": "General human physiology",
+      "associationNote": "Descriptive clinical physiology verified via polysomnography (PSG)",
+      "limitations": "Healthy percentages shift with age, recent sleep loss, alcohol, and night-to-night variability.",
+      "publishedDate": "NHLBI current",
+      "readingMinutes": 3,
+      "isMyth": false,
+      "citations": [
+        { "org": "NIH / NHLBI", "title": "How Sleep Works — Sleep Phases and Stages", "url": "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep" }
+      ]
+    },
+    {
+      "id": "art_circadian_pressure",
+      "category": "Biology",
+      "title": "Circadian rhythm & sleep pressure",
+      "summary": "How your internal 24-hour clock (Process C) teams up with homeostatic sleep drive (Process S).",
+      "body": "Sleep scientists often explain sleep timing using the Two-Process Model:\n\n1. Process S (Sleep pressure): The longer you stay awake, the more sleep drive builds—closely associated with adenosine accumulation in the brain. Sleep dissipates this pressure.\n\n2. Process C (Circadian rhythm): Your brain's master clock (the suprachiasmatic nucleus) runs an ~24-hour rhythm anchored primarily by light and darkness, signaling when to be alert and when to release melatonin.\n\nWhen both align—high evening sleep pressure meeting a dimming circadian window—falling asleep feels natural. Caffeine temporarily blocks adenosine receptors, masking sleep pressure without clearing it.",
+      "evidenceTier": "D_THEORETICAL",
+      "population": "Humans & translational neuroscience",
+      "associationNote": "Mechanistic biological model supported by lab EEG & circadian studies",
+      "limitations": "Apps cannot directly measure adenosine or central clock phase; these concepts help frame habits.",
+      "publishedDate": "2016 reappraisal",
+      "readingMinutes": 3,
+      "isMyth": false,
+      "citations": [
+        { "org": "Borbély et al. (2016)", "title": "The two-process model of sleep regulation: a reappraisal", "url": "https://pubmed.ncbi.nlm.nih.gov/26762182/" },
+        { "org": "NIH / NHLBI", "title": "Sleep-Wake Homeostasis & Circadian Rhythms", "url": "https://www.nhlbi.nih.gov/health/sleep/sleep-wake-cycle" }
+      ]
+    },
+    {
+      "id": "art_regularity",
+      "category": "Habits",
+      "title": "Why sleep consistency matters",
+      "summary": "Regular bedtimes and wake times may be as important as total hours for long-term health.",
+      "body": "Public health advice used to focus almost solely on hours slept. Growing research highlights sleep regularity—going to bed and waking up around the same time each day—as a key pillar of sleep health.\n\nThe National Sleep Foundation consensus concluded that consistent sleep timing supports daytime alertness, performance, and health. Large UK Biobank actigraphy cohorts (2024) also found higher sleep regularity associated with lower all-cause mortality risk than duration alone.\n\nTip: If you cannot change everything at once, start by anchoring a consistent wake-up time within roughly 30–60 minutes across most days.",
+      "evidenceTier": "A_GUIDELINE",
+      "population": "Adults (NSF consensus); mid-to-older adults in UK Biobank cohorts",
+      "associationNote": "Expert consensus + prospective cohort associations (not proof of causation alone)",
+      "limitations": "Shift workers, caregivers, and students face real constraints; weekend catch-up may help when weekday sleep is cut short.",
+      "publishedDate": "2023–2024",
+      "readingMinutes": 3,
+      "isMyth": false,
+      "citations": [
+        { "org": "NSF Consensus (Sletten et al., 2023/2024)", "title": "The importance of sleep regularity", "url": "https://pubmed.ncbi.nlm.nih.gov/37739821/" },
+        { "org": "Windred et al. (2024)", "title": "Sleep regularity is a stronger predictor of mortality risk than sleep duration", "url": "https://pubmed.ncbi.nlm.nih.gov/37738616/" }
+      ]
+    },
+    {
+      "id": "art_light_exposure",
+      "category": "Environment",
+      "title": "Daylight, evening light & darkness",
+      "summary": "Expert indoor lighting targets across morning, evening, and nighttime to support your body clock.",
+      "body": "Light is the strongest external cue for your circadian rhythm. An international consensus of photobiology researchers (Brown et al., 2022) recommended measuring light at eye level using melanopic EDI:\n\n• Daytime: Bright indoor light or outdoor daylight (≥250 lux mel-EDI) reinforces alertness and night-time sleep timing.\n• Evening (3+ hours before bed): Dim lighting (<10 lux mel-EDI) avoids suppressing natural melatonin.\n• Sleep time: Keep the room as dark as safely possible (<1 lux mel-EDI).\n\nPractical takeaway: get morning daylight soon after waking, dim overhead lights in the evening, and soften bedroom light leakage.",
+      "evidenceTier": "A_GUIDELINE",
+      "population": "Healthy adults",
+      "associationNote": "Expert consensus grounded in controlled photobiology trials",
+      "limitations": "Smartphone ambient sensors cannot measure true eye-level melanopic spectrum.",
+      "publishedDate": "2022",
+      "readingMinutes": 3,
+      "isMyth": false,
+      "citations": [
+        { "org": "Brown et al. (2022), PLoS Biology", "title": "Recommendations for daytime, evening, and nighttime indoor light exposure", "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3001571" }
+      ]
+    },
+    {
+      "id": "art_caffeine",
+      "category": "Habits",
+      "title": "Caffeine timing & sleep architecture",
+      "summary": "What a 24-study meta-analysis found about afternoon coffee, deep sleep, and cutoffs.",
+      "body": "Caffeine keeps you alert by blocking adenosine receptors—even long after the buzz fades. A 2023 systematic review and meta-analysis of 24 studies found caffeine consumption reduced total sleep time by an average of 45 minutes, lowered efficiency by 7%, delayed sleep onset by 9 minutes, increased wake time after sleep onset by 12 minutes, and reduced deep sleep.\n\nModeled cutoff averages to avoid shorter sleep:\n• Standard coffee (~107 mg): ~8.8 hours before bed.\n• High-dose pre-workout (~217.5 mg): ~13.2 hours before bed.\n\nCaffeine's half-life varies widely (2–10 hours) across individuals, so treat these windows as experiments rather than strict rules.",
+      "evidenceTier": "B_META_ANALYSIS",
+      "population": "Mostly healthy adults across 24 crossover/controlled studies",
+      "associationNote": "Causal effects demonstrated in controlled experimental studies",
+      "limitations": "Individual metabolism varies greatly with genetics, tolerance, age, pregnancy, and medications.",
+      "publishedDate": "2023",
+      "readingMinutes": 3,
+      "isMyth": false,
+      "citations": [
+        { "org": "Gardiner et al. (2023), Sleep Med Rev", "title": "The effect of caffeine on subsequent sleep: systematic review & meta-analysis", "url": "https://pubmed.ncbi.nlm.nih.gov/36870101/" }
+      ]
+    },
+    {
+      "id": "art_exercise",
+      "category": "Habits",
+      "title": "Exercise timing & recovery",
+      "summary": "Moderate evening movement is usually fine—intense late workouts need extra cool-down time.",
+      "body": "A common rule warns against any evening exercise, but a 2019 systematic review and meta-analysis (Stutz et al.) challenged that blanket advice.\n\n• Moderate evening activity—even ending 30+ minutes before bed—generally did NOT impair sleep and was linked with slightly more deep (slow-wave) sleep.\n• Exception: Vigorous, high-intensity workouts right before bed when heart rate and core temperature remain elevated were associated with lower sleep efficiency and more awakenings.\n\nTrack how your own body responds on workout evenings versus rest evenings.",
+      "evidenceTier": "B_META_ANALYSIS",
+      "population": "Healthy participants",
+      "associationNote": "Meta-analysis of controlled evening-exercise trials",
+      "limitations": "Fewer studies cover late competitive training or people with chronic insomnia.",
+      "publishedDate": "2019",
+      "readingMinutes": 2,
+      "isMyth": false,
+      "citations": [
+        { "org": "Stutz et al. (2019), Sports Medicine", "title": "Effects of Evening Exercise on Sleep in Healthy Participants", "url": "https://pubmed.ncbi.nlm.nih.gov/30374942/" }
+      ]
+    },
+    {
+      "id": "art_nutrition",
+      "category": "Habits",
+      "title": "Meal timing & balanced nutrition",
+      "summary": "Gentle, non-restrictive evidence on how fiber, heavy late meals, and regular eating relate to sleep.",
+      "body": "Digestive organs carry their own peripheral clocks coordinated with your sleep-wake rhythm. Scientific statements from the American Heart Association highlight associations between regular daytime eating patterns and better cardiometabolic health, whereas heavy late-night meals may disrupt comfort and circadian alignment.\n\nSmall inpatient sleep studies have also observed that diets higher in fiber and lower in saturated fat/added sugars were associated with deeper slow-wave sleep and fewer awakenings.\n\nBetterSleep does not promote restrictive diets or rigid food rules—aim for balanced meals and notice how meal timing affects your own comfort.",
+      "evidenceTier": "C_COHORT",
+      "population": "Adults (AHA statements & small inpatient trials)",
+      "associationNote": "Observational associations plus small controlled dietary crossover studies",
+      "limitations": "Diet-sleep links are bidirectional and confounded by stress, schedule, and overall lifestyle.",
+      "publishedDate": "2016–2017+",
+      "readingMinutes": 3,
+      "isMyth": false,
+      "citations": [
+        { "org": "St-Onge et al., AHA Statement", "title": "Meal Timing and Frequency: Implications for Cardiovascular Disease Prevention", "url": "https://pubmed.ncbi.nlm.nih.gov/28137935/" },
+        { "org": "St-Onge et al. (2016)", "title": "Fiber and saturated fat are associated with sleep arousals and slow wave sleep", "url": "https://pubmed.ncbi.nlm.nih.gov/26156950/" }
+      ]
+    },
+    {
+      "id": "art_screens",
+      "category": "Habits",
+      "title": "Screens before bed: a two-way street",
+      "summary": "Why bedtime tech isn't simply 'blue light is bad'—arousal, habits, and emotion all play a part.",
+      "body": "Research shows the link between evening screen use and sleep is bidirectional (Bauducco et al., 2024): stimulating content, bright screens, and late scrolling can delay bedtime, while trouble falling asleep also leads people to reach for their phones as a distraction or emotional regulator.\n\nIf you wind down with your phone, try dimming brightness, avoiding emotionally activating feeds or notifications, and swapping the last 20–30 minutes for calmer offline routines when possible.",
+      "evidenceTier": "D_THEORETICAL",
+      "population": "Youth, adolescents, and young adults",
+      "associationNote": "Bidirectional associations; content type matters more than minutes alone",
+      "limitations": "Not every evening screen habit disrupts sleep equally—passive calming audio differs from interactive scrolling.",
+      "publishedDate": "2024",
+      "readingMinutes": 3,
+      "isMyth": false,
+      "citations": [
+        { "org": "Bauducco et al. (2024), Sleep Med Rev", "title": "A bidirectional model of sleep and technology use", "url": "https://pubmed.ncbi.nlm.nih.gov/38909446/" }
+      ]
+    },
+    {
+      "id": "art_environment",
+      "category": "Environment",
+      "title": "Bedroom temperature, noise & comfort",
+      "summary": "Why thermal comfort helps sleep—and why older adults may prefer slightly warmer rooms.",
+      "body": "Falling asleep naturally coincides with a gentle drop in core body temperature. Excess bedroom heat consistently increases wakefulness and reduces deep and REM sleep.\n\nReal-world home studies tracking community-dwelling older adults across ~11,000 nights (Baniassadi et al., 2023) found sleep efficiency peaked between 20°C and 25°C (68–77°F) and dropped 5–10% as rooms warmed toward 25–30°C. With appropriate bedding, slightly cool conditions are generally well-tolerated, though preferences vary widely.\n\nCombine comfortable temperature with dark curtains and lower sudden noises to protect uninterrupted sleep.",
+      "evidenceTier": "B_META_ANALYSIS",
+      "population": "Adults & community-dwelling older adults",
+      "associationNote": "Experimental lab reviews + longitudinal home sensor observations",
+      "limitations": "Ideal room temperature varies significantly with bedding, humidity, age, and personal comfort.",
+      "publishedDate": "2012 / 2023",
+      "readingMinutes": 3,
+      "isMyth": false,
+      "citations": [
+        { "org": "Baniassadi et al. (2023)", "title": "Nighttime ambient temperature and sleep in community-dwelling older adults", "url": "https://pubmed.ncbi.nlm.nih.gov/37169184/" },
+        { "org": "Okamoto-Mizuno & Mizuno (2012)", "title": "Effects of thermal environment on sleep and circadian rhythm", "url": "https://pubmed.ncbi.nlm.nih.gov/22738673/" }
+      ]
+    },
+    {
+      "id": "art_stress_relaxation",
+      "category": "Foundations",
+      "title": "Stress, arousal & evidence-based care",
+      "summary": "How calming routines help—and when persistent sleep issues call for real clinical support.",
+      "body": "Mental stress and physical arousal make it harder to transition into sleep. Gentle relaxation practices—slow breathing, progressive muscle release, journaling worries earlier in the evening—help lower pre-sleep arousal.\n\nImportant clinical context (AASM 2021 Guideline): For persistent chronic insomnia, multicomponent Cognitive Behavioral Therapy for Insomnia (CBT-I) is strongly recommended as first-line treatment. Sleep hygiene tips alone are helpful for general wellness, but are NOT sufficient as standalone therapy for chronic insomnia.\n\nIf sleep problems persist for weeks or significantly affect daytime safety and mood, speak with a qualified doctor or sleep specialist.",
+      "evidenceTier": "A_GUIDELINE",
+      "population": "Adults with general stress or chronic insomnia",
+      "associationNote": "GRADE clinical practice guideline based on randomized controlled trials",
+      "limitations": "BetterSleep offers education only—never diagnosis, medication advice, or clinical CBT-I.",
+      "publishedDate": "2021",
+      "readingMinutes": 3,
+      "isMyth": false,
+      "citations": [
+        { "org": "AASM (Edinger et al., 2021)", "title": "Behavioral and psychological treatments for chronic insomnia disorder", "url": "https://pubmed.ncbi.nlm.nih.gov/33164742/" }
+      ]
+    },
+    {
+      "id": "art_wearable_limits",
+      "category": "Tracking",
+      "title": "Wearable accuracy & sleep stage limits",
+      "summary": "What consumer watches do well—and why estimated sleep stages are not clinical measurements.",
+      "body": "In a landmark lab study comparing seven consumer sleep trackers against gold-standard polysomnography (Chinoy et al., 2021):\n\n• Sleep detection (sensitivity) was very high (≥0.93) across tested devices.\n• Wake detection (specificity) was low-to-medium (0.18–0.54), meaning brief awakenings are often missed.\n• Specific sleep-stage labels (light, deep, REM) were mixed and inconsistent compared with clinical EEG.\n• Accuracy declined further on disrupted nights.\n\nUse wearable metrics to spot broad multi-week patterns—never treat a single night's stage chart or watch score as a medical verdict.",
+      "evidenceTier": "D_THEORETICAL",
+      "population": "34 healthy young adults in sleep laboratory validation",
+      "associationNote": "Direct benchmark comparison vs. polysomnography (PSG)",
+      "limitations": "Firmware evolves over time, yet consumer devices still lack EEG brain-wave confirmation.",
+      "publishedDate": "2021",
+      "readingMinutes": 3,
+      "isMyth": false,
+      "citations": [
+        { "org": "Chinoy et al. (2021), SLEEP", "title": "Performance of seven consumer sleep-tracking devices compared with polysomnography", "url": "https://pubmed.ncbi.nlm.nih.gov/33378539/" }
+      ]
+    },
+    {
+      "id": "art_myth_debt",
+      "category": "Myths",
+      "title": "Myth: Sleep debt is an exact bank account",
+      "summary": "Why lost sleep cannot always be cleanly erased with one big weekend lie-in.",
+      "body": "The phrase 'sleep debt' helps illustrate accumulated fatigue, but the biology is more complex than simple addition and subtraction. Different brain functions—mood, reaction speed, memory—recover at different rates after short sleep.\n\nThe National Sleep Foundation notes that some weekend catch-up sleep can help when weekday sleep is insufficient, yet keeping a steady schedule throughout the week remains the stronger goal. Avoid stressing over exact 'hours owed' displayed by wellness apps.",
+      "evidenceTier": "A_GUIDELINE",
+      "population": "General adult population",
+      "associationNote": "Consensus guidance noting limitations of simple debt math",
+      "limitations": "Optimal recovery schedules differ by individual and severity of sleep restriction.",
+      "publishedDate": "2023–2024",
+      "readingMinutes": 2,
+      "isMyth": true,
+      "citations": [
+        { "org": "NSF Consensus (Sletten et al.)", "title": "The importance of sleep regularity", "url": "https://pubmed.ncbi.nlm.nih.gov/37739821/" }
+      ]
+    },
+    {
+      "id": "art_myth_evening_workout",
+      "category": "Myths",
+      "title": "Myth: Never exercise in the evening",
+      "summary": "Evidence shows moderate evening movement generally supports—not harms—your sleep.",
+      "body": "For decades people were told to avoid all evening workouts. Systematic review evidence (Stutz et al., 2019) shows moderate physical activity in the evening does not typically disrupt sleep and may slightly deepen slow-wave sleep. Only very intense, high-stress workouts ending right before bedtime were linked to reduced efficiency.\n\nIf evening is your realistic window to move, keep it moderate and allow time to cool down.",
+      "evidenceTier": "B_META_ANALYSIS",
+      "population": "Healthy adults",
+      "associationNote": "Meta-analysis contradicting blanket evening-exercise prohibition",
+      "limitations": "Listen to your own heart rate and body temperature recovery.",
+      "publishedDate": "2019",
+      "readingMinutes": 2,
+      "isMyth": true,
+      "citations": [
+        { "org": "Stutz et al. (2019)", "title": "Effects of Evening Exercise on Sleep", "url": "https://pubmed.ncbi.nlm.nih.gov/30374942/" }
+      ]
+    }
+  ],
+  "glossary": [
+    { "key": "sol", "term": "Sleep Onset Latency (SOL)", "def": "Time taken from lights out / trying to sleep until falling asleep." },
+    { "key": "se", "term": "Sleep Efficiency (SE)", "def": "Percentage of time spent asleep relative to total time in bed." },
+    { "key": "waso", "term": "Wake After Sleep Onset (WASO)", "def": "Total minutes spent awake during the night after first falling asleep." },
+    { "key": "tst", "term": "Total Sleep Time (TST)", "def": "Actual time asleep, excluding sleep latency and nighttime awakenings." },
+    { "key": "rem", "term": "REM Sleep", "def": "Rapid Eye Movement stage associated with vivid dreaming, memory, and emotion regulation." },
+    { "key": "nrem", "term": "Non-REM Sleep (N1–N3)", "def": "Stages progressing from light transition (N1/N2) into restorative deep slow-wave sleep (N3)." },
+    { "key": "sws", "term": "Slow-Wave Sleep (SWS)", "def": "Deepest stage of Non-REM sleep (N3), tied to physical restoration and sleep pressure recovery." },
+    { "key": "circadian", "term": "Circadian Rhythm", "def": "Internal ~24-hour biological clock regulating sleepiness, alertness, hormones, and body temperature." },
+    { "key": "scn", "term": "Suprachiasmatic Nucleus (SCN)", "def": "Master circadian pacemaker in the hypothalamus synchronized primarily by light." },
+    { "key": "process_s", "term": "Process S (Sleep Pressure)", "def": "Homeostatic sleep drive that rises with wakefulness and dissipates during sleep." },
+    { "key": "adenosine", "term": "Adenosine", "def": "Neuromodulator that accumulates while awake and contributes to drowsy sleep pressure." },
+    { "key": "mel_edi", "term": "Melanopic EDI", "def": "Metric quantifying how strongly light stimulates circadian melanopsin receptors at the eye." },
+    { "key": "sri", "term": "Sleep Regularity", "def": "Consistency of sleep and wake times from one day to the next." },
+    { "key": "fragmentation", "term": "Sleep Fragmentation", "def": "Repeated brief awakenings or stage interruptions that reduce sleep continuity." },
+    { "key": "psg", "term": "Polysomnography (PSG)", "def": "Gold-standard overnight clinical sleep study measuring brain waves, eye movement, and breathing." },
+    { "key": "cbti", "term": "CBT-I", "def": "Cognitive Behavioral Therapy for Insomnia — first-line evidence-based care for chronic insomnia." },
+    { "key": "chronotype", "term": "Chronotype", "def": "Natural preference for earlier or later sleep-wake timing." },
+    { "key": "hygiene", "term": "Sleep Hygiene", "def": "Everyday environmental and behavioral habits that support restful sleep (not a standalone insomnia cure)." }
+  ]
+}
