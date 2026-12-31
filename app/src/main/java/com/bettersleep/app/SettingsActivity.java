@@ -18,6 +18,7 @@ import com.bettersleep.app.ui.GlassOptionPicker;
 import com.bettersleep.app.ui.LiquidBottomNav;
 import com.bettersleep.app.ui.ThemePreferences;
 import com.bettersleep.app.ui.UiChrome;
+import com.bettersleep.app.utils.AppExecutors;
 
 import java.util.Collections;
 import java.util.Set;
@@ -84,10 +85,13 @@ public class SettingsActivity extends BaseAuthActivity {
                 .setTitle("Delete imported sleep records?")
                 .setMessage("This removes only Health Connect records already copied into BetterSleep for this local account. It does not delete anything from Health Connect.")
                 .setNegativeButton("Cancel", null)
-                .setPositiveButton("Delete", (dialog, which) -> {
-                    int deleted = SleepHistoryStore.deleteHealthConnectSessions(this);
-                    Toast.makeText(this, "Deleted " + deleted + " imported records.", Toast.LENGTH_LONG).show();
-                }).show());
+                .setPositiveButton("Delete", (dialog, which) -> AppExecutors.diskIO().execute(() -> {
+                    int deleted = SleepHistoryStore.deleteHealthConnectSessions(getApplicationContext());
+                    AppExecutors.mainThread().execute(() -> {
+                        if (isFinishing() || isDestroyed()) return;
+                        Toast.makeText(this, "Deleted " + deleted + " imported records.", Toast.LENGTH_LONG).show();
+                    });
+                })).show());
         findViewById(R.id.databaseButton).setOnClickListener(v -> {
             UiChrome.hapticTap(v);
             startActivity(new Intent(this, DatabaseActivity.class));

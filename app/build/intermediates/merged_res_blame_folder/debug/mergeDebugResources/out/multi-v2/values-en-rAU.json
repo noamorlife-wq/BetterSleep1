@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.bettersleep.app-mergeDebugResources-31:/values-en-rAU/values-en-rAU.xml",
+            "outputFile": "com.bettersleep.app-mergeDebugResources-35:/values-en-rAU/values-en-rAU.xml",
             "map": [
                 {
                     "source": "C:\\Users\\Atid\\.gradle\\caches\\9.6.0\\transforms\\e53373387174eddc22c7f449f74afb37\\transformed\\appcompat-1.7.0\\res\\values-en-rAU\\values-en-rAU.xml",

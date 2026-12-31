@@ -33,11 +33,19 @@ public class ScienceLibraryActivity extends BaseAuthActivity {
     private EditText searchInput;
     private int currentTab = 0;
 
+    private Typeface titleFont;
+    private Typeface bodyFont;
+    private Typeface boldFont;
+
     @Override
     protected void onCreate(Bundle state) {
         super.onCreate(state);
         if (redirectIfSignedOut()) return;
         setContentView(R.layout.activity_science_library);
+
+        titleFont = ResourcesCompat.getFont(this, R.font.plus_jakarta_sans_600);
+        bodyFont = ResourcesCompat.getFont(this, R.font.manrope_400);
+        boldFont = ResourcesCompat.getFont(this, R.font.manrope_700);
 
         UiChrome.applySystemBarPadding(findViewById(R.id.libraryScroll), true, true, 16);
         UiChrome.animateEntrance(findViewById(R.id.libraryContent));
@@ -71,9 +79,6 @@ public class ScienceLibraryActivity extends BaseAuthActivity {
         float d = getResources().getDisplayMetrics().density;
         int pad = Math.round(16 * d);
         int marginBottom = Math.round(11 * d);
-        Typeface titleFont = ResourcesCompat.getFont(this, R.font.plus_jakarta_sans_600);
-        Typeface bodyFont = ResourcesCompat.getFont(this, R.font.manrope_400);
-        Typeface boldFont = ResourcesCompat.getFont(this, R.font.manrope_700);
 
         if (currentTab == 2) {
             List<GlossaryTerm> terms = repo.searchGlossary(query);

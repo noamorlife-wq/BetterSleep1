@@ -80,16 +80,18 @@ public final class UiChrome {
         int count = Math.min(container.getChildCount(), 10);
         float offset = 16f * container.getResources().getDisplayMetrics().density;
         for (int i = 0; i < count; i++) {
-            View child = container.getChildAt(i);
+            final View child = container.getChildAt(i);
             if (child.getVisibility() != View.VISIBLE) continue;
             child.setAlpha(0f);
             child.setTranslationY(offset);
+            child.setLayerType(View.LAYER_TYPE_HARDWARE, null);
             child.animate()
                     .alpha(1f)
                     .translationY(0f)
-                    .setDuration(420)
-                    .setStartDelay(i * 42L)
+                    .setDuration(400)
+                    .setStartDelay(i * 35L)
                     .setInterpolator(EASE_OUT)
+                    .withEndAction(() -> child.setLayerType(View.LAYER_TYPE_NONE, null))
                     .start();
         }
     }
@@ -103,7 +105,12 @@ public final class UiChrome {
         Intent intent = new Intent(from, target);
         intent.addFlags(Intent.FLAG_ACTIVITY_REORDER_TO_FRONT | Intent.FLAG_ACTIVITY_SINGLE_TOP);
         from.startActivity(intent);
-        from.overridePendingTransition(android.R.anim.fade_in, android.R.anim.fade_out);
+        if (android.os.Build.VERSION.SDK_INT >= 34) {
+            from.overrideActivityTransition(Activity.OVERRIDE_TRANSITION_OPEN,
+                    android.R.anim.fade_in, android.R.anim.fade_out);
+        } else {
+            from.overridePendingTransition(android.R.anim.fade_in, android.R.anim.fade_out);
+        }
     }
 
     public static int scoreTintBg(android.content.Context ctx, int score) {

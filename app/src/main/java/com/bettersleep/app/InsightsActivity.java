@@ -9,6 +9,7 @@ import android.widget.TextView;
 import com.bettersleep.app.data.SleepHistoryStore;
 import com.bettersleep.app.ui.LiquidBottomNav;
 import com.bettersleep.app.ui.UiChrome;
+import com.bettersleep.app.utils.AppExecutors;
 
 import java.util.List;
 
@@ -43,44 +44,51 @@ public class InsightsActivity extends BaseAuthActivity {
     }
 
     private void refreshInsights() {
-        List<SleepSession> sessions = SleepHistoryStore.loadSessions(this);
-        TextView body = findViewById(R.id.personalInsightText);
-        TextView pill = findViewById(R.id.insightDeltaPill);
-        View compareRow = findViewById(R.id.insightCompareRow);
-        TextView prevView = findViewById(R.id.insightPrevScore);
-        TextView latestView = findViewById(R.id.insightLatestScore);
+        AppExecutors.diskIO().execute(() -> {
+            List<SleepSession> sessions = SleepHistoryStore.loadSessions(getApplicationContext());
+            AppExecutors.mainThread().execute(() -> {
+                if (isFinishing() || isDestroyed()) return;
+                TextView body = findViewById(R.id.personalInsightText);
+                TextView pill = findViewById(R.id.insightDeltaPill);
+                View compareRow = findViewById(R.id.insightCompareRow);
+                TextView prevView = findViewById(R.id.insightPrevScore);
+                TextView latestView = findViewById(R.id.insightLatestScore);
 
-        String message;
-        if (sessions.size() < 2) {
-            compareRow.setVisibility(View.GONE);
-            pill.setText("Getting started");
-            message = "Complete at least two check-ins to begin comparing your own nights. For now, focus on one consistent habit rather than chasing a perfect score.";
-        } else {
-            int latest = sessions.get(0).getSleepScore();
-            int previous = sessions.get(1).getSleepScore();
-            int diff = latest - previous;
-            compareRow.setVisibility(View.VISIBLE);
-            prevView.setText(previous + "/100");
-            latestView.setText(latest + "/100");
+                if (body == null || pill == null || compareRow == null || prevView == null || latestView == null) return;
 
-            if (diff > 0) {
-                pill.setText("+" + diff + " pts");
-                message = "Your latest " + (sessions.get(0).isEstimatedScore() ? "estimated watch-based score" : "sleep score")
-                        + " is up by " + diff + " points compared with the previous entry. Notice what changed — one night alone is not a trend.";
-            } else if (diff < 0) {
-                pill.setText(diff + " pts");
-                message = "Your latest " + (sessions.get(0).isEstimatedScore() ? "estimated watch-based score" : "sleep score")
-                        + " is down by " + Math.abs(diff) + " points compared with the previous entry. Check your notes and room context before drawing conclusions.";
-            } else {
-                pill.setText("Steady");
-                message = "Your last two entries share the same score. More nights will help you notice gentle patterns over time.";
-            }
+                String message;
+                if (sessions.size() < 2) {
+                    compareRow.setVisibility(View.GONE);
+                    pill.setText("Getting started");
+                    message = "Complete at least two check-ins to begin comparing your own nights. For now, focus on one consistent habit rather than chasing a perfect score.";
+                } else {
+                    int latest = sessions.get(0).getSleepScore();
+                    int previous = sessions.get(1).getSleepScore();
+                    int diff = latest - previous;
+                    compareRow.setVisibility(View.VISIBLE);
+                    prevView.setText(previous + "/100");
+                    latestView.setText(latest + "/100");
 
-            if (sessions.get(0).isFromHealthConnect() != sessions.get(1).isFromHealthConnect()) {
-                message += "\n\nNote: these two entries come from different sources (self-reported vs. Health Connect estimate), so the scores are not directly comparable.";
-            }
-        }
-        body.setText(message);
+                    if (diff > 0) {
+                        pill.setText("+" + diff + " pts");
+                        message = "Your latest " + (sessions.get(0).isEstimatedScore() ? "estimated watch-based score" : "sleep score")
+                                + " is up by " + diff + " points compared with the previous entry. Notice what changed — one night alone is not a trend.";
+                    } else if (diff < 0) {
+                        pill.setText(diff + " pts");
+                        message = "Your latest " + (sessions.get(0).isEstimatedScore() ? "estimated watch-based score" : "sleep score")
+                                + " is down by " + Math.abs(diff) + " points compared with the previous entry. Check your notes and room context before drawing conclusions.";
+                    } else {
+                        pill.setText("Steady");
+                        message = "Your last two entries share the same score. More nights will help you notice gentle patterns over time.";
+                    }
+
+                    if (sessions.get(0).isFromHealthConnect() != sessions.get(1).isFromHealthConnect()) {
+                        message += "\n\nNote: these two entries come from different sources (self-reported vs. Health Connect estimate), so the scores are not directly comparable.";
+                    }
+                }
+                body.setText(message);
+            });
+        });
     }
 
     private void openUrl(String url) {

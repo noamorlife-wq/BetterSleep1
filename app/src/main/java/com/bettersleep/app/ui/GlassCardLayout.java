@@ -156,7 +156,7 @@ public class GlassCardLayout extends LinearLayout {
                     performClick();
                     animate().scaleX(1f).scaleY(1f).setDuration(220)
                             .setInterpolator(new OvershootInterpolator(1.6f)).start();
-                    break;
+                    return true;
                 case MotionEvent.ACTION_CANCEL:
                     animate().scaleX(1f).scaleY(1f).setDuration(220)
                             .setInterpolator(new OvershootInterpolator(1.6f)).start();

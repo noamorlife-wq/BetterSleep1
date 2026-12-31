@@ -40,6 +40,9 @@ public class SleepTrendChartView extends View {
     private int accentStart, accentEnd, fillTop, fillBottom;
     private float density;
 
+    private LinearGradient fillGradient;
+    private LinearGradient lineGradient;
+
     public SleepTrendChartView(Context context) {
         super(context);
         init(context);
@@ -117,6 +120,22 @@ public class SleepTrendChartView extends View {
     }
 
     @Override
+    protected void onSizeChanged(int w, int h, int oldw, int oldh) {
+        super.onSizeChanged(w, h, oldw, oldh);
+        if (w <= 0 || h <= 0) return;
+        float padLeft = 28f * density;
+        float padRight = 16f * density;
+        float padTop = 18f * density;
+        float padBottom = 26f * density;
+        float plotH = h - padTop - padBottom;
+
+        fillGradient = new LinearGradient(0f, padTop, 0f, padTop + plotH,
+                fillTop, fillBottom, Shader.TileMode.CLAMP);
+        lineGradient = new LinearGradient(padLeft, 0f, w - padRight, 0f,
+                accentStart, accentEnd, Shader.TileMode.CLAMP);
+    }
+
+    @Override
     protected void onDraw(Canvas canvas) {
         int w = getWidth();
         int h = getHeight();
@@ -164,12 +183,10 @@ public class SleepTrendChartView extends View {
         fillPath.lineTo(xs[count - 1], padTop + plotH);
         fillPath.close();
 
-        fillPaint.setShader(new LinearGradient(0f, padTop, 0f, padTop + plotH,
-                fillTop, fillBottom, Shader.TileMode.CLAMP));
+        if (fillGradient != null) fillPaint.setShader(fillGradient);
         canvas.drawPath(fillPath, fillPaint);
 
-        linePaint.setShader(new LinearGradient(padLeft, 0f, w - padRight, 0f,
-                accentStart, accentEnd, Shader.TileMode.CLAMP));
+        if (lineGradient != null) linePaint.setShader(lineGradient);
         canvas.drawPath(linePath, linePaint);
 
         // Draw circular nodes & subtle labels (first, mid, last to stay uncluttered)

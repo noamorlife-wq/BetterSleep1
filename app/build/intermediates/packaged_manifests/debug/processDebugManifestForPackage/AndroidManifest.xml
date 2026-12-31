@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="com.bettersleep.app"
-    android:versionCode="6"
-    android:versionName="2.3-fixes" >
+    android:versionCode="7"
+    android:versionName="3.0-intelligence" >
 
     <uses-sdk
         android:minSdkVersion="29"
@@ -85,6 +85,22 @@
         <activity
             android:name="com.bettersleep.app.HomeActivity"
             android:exported="false" />
+        <!-- Phase 2–4 Screens -->
+        <activity
+            android:name="com.bettersleep.app.presentation.library.ScienceLibraryActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.bettersleep.app.presentation.library.ArticleDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.bettersleep.app.presentation.onboarding.OnboardingActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.bettersleep.app.presentation.history.SessionDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.bettersleep.app.presentation.journal.SleepJournalActivity"
+            android:exported="false" />
 
         <service
             android:name="androidx.health.platform.client.impl.sdkservice.HealthDataSdkService"
@@ -109,6 +125,11 @@
                 android:name="androidx.profileinstaller.ProfileInstallerInitializer"
                 android:value="androidx.startup" />
         </provider>
+
+        <service
+            android:name="androidx.room.MultiInstanceInvalidationService"
+            android:directBootAware="true"
+            android:exported="false" />
 
         <receiver
             android:name="androidx.profileinstaller.ProfileInstallReceiver"

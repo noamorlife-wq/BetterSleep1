@@ -1,8 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="64dp" android:height="64dp" android:viewportWidth="64" android:viewportHeight="64">
-    <path android:fillColor="#00000000" android:strokeColor="#F2F0E9" android:strokeWidth="2.1"
-        android:strokeLineCap="round" android:strokeLineJoin="round"
-        android:pathData="M42,8 A25,25 0,1 0,55,48 A21,21 0,0 1,42,8" />
-    <path android:fillColor="#C5E86C" android:pathData="M45,17 L47,22 L52,24 L47,26 L45,31 L43,26 L38,24 L43,22 Z" />
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Subtle frosted crescent & warm star mark -->
+    <path
+        android:fillColor="@color/accent_primary_soft"
+        android:pathData="M32,4 A28,28 0,1 0,32,60 A28,28 0,1 0,32,4 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="@color/glass_border_strong"
+        android:strokeWidth="1.4"
+        android:pathData="M32,4.7 A27.3,27.3 0,1 0,32,59.3 A27.3,27.3 0,1 0,32,4.7 Z" />
+    <path
+        android:fillColor="@color/accent_primary"
+        android:pathData="M37,15 A17,17 0,1 0,46,43 A14,14 0,0 1,37,15 Z" />
+    <path
+        android:fillColor="@color/accent_peach"
+        android:pathData="M43,19 L44.5,23 L48.5,24.5 L44.5,26 L43,30 L41.5,26 L37.5,24.5 L41.5,23 Z" />
 </vector>

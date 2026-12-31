@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.bettersleep.app-mergeDebugResources-31:/values-gl/values-gl.xml",
+            "outputFile": "com.bettersleep.app-mergeDebugResources-35:/values-gl/values-gl.xml",
             "map": [
                 {
                     "source": "C:\\Users\\Atid\\.gradle\\caches\\9.6.0\\transforms\\dcfed9fd296cb190033eb6621701d42c\\transformed\\core-1.13.0\\res\\values-gl\\values-gl.xml",

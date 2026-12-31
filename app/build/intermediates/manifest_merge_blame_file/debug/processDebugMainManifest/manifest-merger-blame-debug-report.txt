@@ -1,22 +1,22 @@
 1<?xml version="1.0" encoding="utf-8"?>
 2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
 3    package="com.bettersleep.app"
-4    android:versionCode="6"
-5    android:versionName="2.3-fixes" >
+4    android:versionCode="7"
+5    android:versionName="3.0-intelligence" >
 6
 7    <uses-sdk
 8        android:minSdkVersion="29"
 9        android:targetSdkVersion="35" />
 10
 11    <uses-permission android:name="android.permission.health.READ_SLEEP" />
-11-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:3:5-76
-11-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:3:22-73
+11-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:3:5-76
+11-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:3:22-73
 12
 13    <queries>
-13-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:4:5-6:15
+13-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:4:5-6:15
 14        <package android:name="com.google.android.apps.healthdata" />
-14-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:5:9-70
-14-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:5:18-67
+14-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:5:9-70
+14-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:5:18-67
 15    </queries>
 16
 17    <permission
@@ -31,209 +31,249 @@
 21-->[androidx.core:core:1.13.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\dcfed9fd296cb190033eb6621701d42c\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
 22
 23    <application
-23-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:7:5-42:19
+23-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:7:5-48:19
 24        android:allowBackup="false"
-24-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:8:9-36
+24-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:8:9-36
 25        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
 25-->[androidx.core:core:1.13.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\dcfed9fd296cb190033eb6621701d42c\transformed\core-1.13.0\AndroidManifest.xml:28:18-86
 26        android:debuggable="true"
 27        android:extractNativeLibs="false"
 28        android:label="@string/app_name"
-28-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:9:9-41
+28-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:9:9-41
 29        android:supportsRtl="true"
-29-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:10:9-35
+29-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:10:9-35
 30        android:testOnly="true"
 31        android:theme="@style/Theme.BetterSleep" >
-31-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:11:9-49
+31-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:11:9-49
 32        <activity
-32-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:12:9-17:20
+32-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:12:9-17:20
 33            android:name="com.bettersleep.app.LoginActivity"
-33-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:12:19-48
+33-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:12:19-48
 34            android:exported="true" >
-34-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:12:49-72
+34-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:12:49-72
 35            <intent-filter>
-35-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:13:13-16:29
+35-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:13:13-16:29
 36                <action android:name="android.intent.action.MAIN" />
-36-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:14:17-69
-36-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:14:25-66
+36-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:14:17-69
+36-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:14:25-66
 37
 38                <category android:name="android.intent.category.LAUNCHER" />
-38-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:15:17-77
-38-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:15:27-74
+38-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:15:17-77
+38-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:15:27-74
 39            </intent-filter>
 40        </activity>
 41        <activity
-41-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:18:9-79
+41-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:18:9-79
 42            android:name="com.bettersleep.app.RegisterActivity"
-42-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:18:19-51
+42-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:18:19-51
 43            android:exported="false" />
-43-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:18:52-76
+43-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:18:52-76
 44        <activity
-44-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:19:9-23:20
+44-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:19:9-23:20
 45            android:name="com.bettersleep.app.PermissionsRationaleActivity"
-45-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:19:19-63
+45-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:19:19-63
 46            android:exported="true" >
-46-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:19:64-87
+46-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:19:64-87
 47            <intent-filter>
-47-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:20:13-22:29
+47-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:20:13-22:29
 48                <action android:name="androidx.health.ACTION_SHOW_PERMISSIONS_RATIONALE" />
-48-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:21:17-92
-48-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:21:25-89
+48-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:21:17-92
+48-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:21:25-89
 49            </intent-filter>
 50        </activity>
 51
 52        <activity-alias
-52-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:24:9-33:26
+52-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:24:9-33:26
 53            android:name="com.bettersleep.app.ViewPermissionUsageActivity"
-53-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:25:13-56
+53-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:25:13-56
 54            android:exported="true"
-54-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:26:13-36
+54-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:26:13-36
 55            android:permission="android.permission.START_VIEW_PERMISSION_USAGE"
-55-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:28:13-80
+55-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:28:13-80
 56            android:targetActivity="com.bettersleep.app.PermissionsRationaleActivity" >
-56-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:27:13-67
+56-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:27:13-67
 57            <intent-filter>
-57-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:29:13-32:29
+57-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:29:13-32:29
 58                <action android:name="android.intent.action.VIEW_PERMISSION_USAGE" />
-58-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:30:17-86
-58-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:30:25-83
+58-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:30:17-86
+58-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:30:25-83
 59
 60                <category android:name="android.intent.category.HEALTH_PERMISSIONS" />
-60-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:31:17-87
-60-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:31:27-84
+60-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:31:17-87
+60-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:31:27-84
 61            </intent-filter>
 62        </activity-alias>
 63
 64        <activity
-64-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:34:9-79
+64-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:34:9-79
 65            android:name="com.bettersleep.app.DatabaseActivity"
-65-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:34:19-51
+65-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:34:19-51
 66            android:exported="false" />
-66-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:34:52-76
+66-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:34:52-76
 67        <activity
-67-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:35:9-79
+67-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:35:9-79
 68            android:name="com.bettersleep.app.SettingsActivity"
-68-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:35:19-51
+68-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:35:19-51
 69            android:exported="false" />
-69-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:35:52-76
+69-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:35:52-76
 70        <activity
-70-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:36:9-79
+70-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:36:9-79
 71            android:name="com.bettersleep.app.InsightsActivity"
-71-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:36:19-51
+71-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:36:19-51
 72            android:exported="false" />
-72-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:36:52-76
+72-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:36:52-76
 73        <activity
-73-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:37:9-82
+73-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:37:9-82
 74            android:name="com.bettersleep.app.EnvironmentActivity"
-74-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:37:19-54
+74-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:37:19-54
 75            android:exported="false" />
-75-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:37:55-79
+75-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:37:55-79
 76        <activity
-76-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:38:9-78
+76-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:38:9-78
 77            android:name="com.bettersleep.app.HistoryActivity"
-77-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:38:19-50
+77-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:38:19-50
 78            android:exported="false" />
-78-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:38:51-75
+78-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:38:51-75
 79        <activity
-79-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:39:9-77
+79-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:39:9-77
 80            android:name="com.bettersleep.app.ResultActivity"
-80-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:39:19-49
+80-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:39:19-49
 81            android:exported="false" />
-81-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:39:50-74
+81-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:39:50-74
 82        <activity
-82-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:40:9-84
+82-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:40:9-84
 83            android:name="com.bettersleep.app.QuestionnaireActivity"
-83-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:40:19-56
+83-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:40:19-56
 84            android:exported="false" />
-84-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:40:57-81
+84-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:40:57-81
 85        <activity
-85-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:41:9-75
+85-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:41:9-75
 86            android:name="com.bettersleep.app.HomeActivity"
-86-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:41:19-47
+86-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:41:19-47
 87            android:exported="false" />
-87-->C:\Users\Atid\Desktop\BetterSleep_Project\app\src\main\AndroidManifest.xml:41:48-72
-88
-89        <service
-89-->[androidx.health.connect:connect-client:1.1.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\3453f1efe0b64e753d449be468218dbd\transformed\connect-client-1.1.0\AndroidManifest.xml:24:9-32:19
-90            android:name="androidx.health.platform.client.impl.sdkservice.HealthDataSdkService"
-90-->[androidx.health.connect:connect-client:1.1.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\3453f1efe0b64e753d449be468218dbd\transformed\connect-client-1.1.0\AndroidManifest.xml:25:13-96
-91            android:enabled="true"
-91-->[androidx.health.connect:connect-client:1.1.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\3453f1efe0b64e753d449be468218dbd\transformed\connect-client-1.1.0\AndroidManifest.xml:26:13-35
-92            android:exported="true" >
-92-->[androidx.health.connect:connect-client:1.1.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\3453f1efe0b64e753d449be468218dbd\transformed\connect-client-1.1.0\AndroidManifest.xml:27:13-36
-93            <intent-filter>
-93-->[androidx.health.connect:connect-client:1.1.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\3453f1efe0b64e753d449be468218dbd\transformed\connect-client-1.1.0\AndroidManifest.xml:29:13-31:29
-94                <action android:name="androidx.health.platform.client.ACTION_BIND_SDK_SERVICE" />
-94-->[androidx.health.connect:connect-client:1.1.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\3453f1efe0b64e753d449be468218dbd\transformed\connect-client-1.1.0\AndroidManifest.xml:30:17-98
-94-->[androidx.health.connect:connect-client:1.1.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\3453f1efe0b64e753d449be468218dbd\transformed\connect-client-1.1.0\AndroidManifest.xml:30:25-95
-95            </intent-filter>
-96        </service>
-97
-98        <provider
-98-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\1d464c9d6afc58060b88df3b4f1557a7\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
-99            android:name="androidx.startup.InitializationProvider"
-99-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\1d464c9d6afc58060b88df3b4f1557a7\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
-100            android:authorities="com.bettersleep.app.androidx-startup"
-100-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\1d464c9d6afc58060b88df3b4f1557a7\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
-101            android:exported="false" >
-101-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\1d464c9d6afc58060b88df3b4f1557a7\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
-102            <meta-data
-102-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\1d464c9d6afc58060b88df3b4f1557a7\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
-103                android:name="androidx.emoji2.text.EmojiCompatInitializer"
-103-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\1d464c9d6afc58060b88df3b4f1557a7\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
-104                android:value="androidx.startup" />
-104-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\1d464c9d6afc58060b88df3b4f1557a7\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
-105            <meta-data
-105-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Atid\.gradle\caches\9.6.0\transforms\c8bf5f9971fdbe09b76b1c21ba7bb90d\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
-106                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
-106-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Atid\.gradle\caches\9.6.0\transforms\c8bf5f9971fdbe09b76b1c21ba7bb90d\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
-107                android:value="androidx.startup" />
-107-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Atid\.gradle\caches\9.6.0\transforms\c8bf5f9971fdbe09b76b1c21ba7bb90d\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
-108            <meta-data
-108-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
-109                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
-109-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
-110                android:value="androidx.startup" />
-110-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
-111        </provider>
-112
-113        <receiver
-113-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
-114            android:name="androidx.profileinstaller.ProfileInstallReceiver"
-114-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
-115            android:directBootAware="false"
-115-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
-116            android:enabled="true"
-116-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
-117            android:exported="true"
-117-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
-118            android:permission="android.permission.DUMP" >
-118-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
-119            <intent-filter>
-119-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
-120                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
-120-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
-120-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
-121            </intent-filter>
-122            <intent-filter>
-122-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
-123                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
-123-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
-123-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
-124            </intent-filter>
-125            <intent-filter>
-125-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
-126                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
-126-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
-126-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
-127            </intent-filter>
-128            <intent-filter>
-128-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
-129                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
-129-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
-129-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
-130            </intent-filter>
-131        </receiver>
-132    </application>
+87-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:41:48-72
+88        <!-- Phase 2–4 Screens -->
+89        <activity
+89-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:43:9-106
+90            android:name="com.bettersleep.app.presentation.library.ScienceLibraryActivity"
+90-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:43:19-78
+91            android:exported="false" />
+91-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:43:79-103
+92        <activity
+92-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:44:9-105
+93            android:name="com.bettersleep.app.presentation.library.ArticleDetailActivity"
+93-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:44:19-77
+94            android:exported="false" />
+94-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:44:78-102
+95        <activity
+95-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:45:9-105
+96            android:name="com.bettersleep.app.presentation.onboarding.OnboardingActivity"
+96-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:45:19-77
+97            android:exported="false" />
+97-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:45:78-102
+98        <activity
+98-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:46:9-105
+99            android:name="com.bettersleep.app.presentation.history.SessionDetailActivity"
+99-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:46:19-77
+100            android:exported="false" />
+100-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:46:78-102
+101        <activity
+101-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:47:9-104
+102            android:name="com.bettersleep.app.presentation.journal.SleepJournalActivity"
+102-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:47:19-76
+103            android:exported="false" />
+103-->C:\Users\Atid\AndroidStudioProjects\MyApplication2\app\src\main\AndroidManifest.xml:47:77-101
+104
+105        <service
+105-->[androidx.health.connect:connect-client:1.1.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\3453f1efe0b64e753d449be468218dbd\transformed\connect-client-1.1.0\AndroidManifest.xml:24:9-32:19
+106            android:name="androidx.health.platform.client.impl.sdkservice.HealthDataSdkService"
+106-->[androidx.health.connect:connect-client:1.1.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\3453f1efe0b64e753d449be468218dbd\transformed\connect-client-1.1.0\AndroidManifest.xml:25:13-96
+107            android:enabled="true"
+107-->[androidx.health.connect:connect-client:1.1.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\3453f1efe0b64e753d449be468218dbd\transformed\connect-client-1.1.0\AndroidManifest.xml:26:13-35
+108            android:exported="true" >
+108-->[androidx.health.connect:connect-client:1.1.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\3453f1efe0b64e753d449be468218dbd\transformed\connect-client-1.1.0\AndroidManifest.xml:27:13-36
+109            <intent-filter>
+109-->[androidx.health.connect:connect-client:1.1.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\3453f1efe0b64e753d449be468218dbd\transformed\connect-client-1.1.0\AndroidManifest.xml:29:13-31:29
+110                <action android:name="androidx.health.platform.client.ACTION_BIND_SDK_SERVICE" />
+110-->[androidx.health.connect:connect-client:1.1.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\3453f1efe0b64e753d449be468218dbd\transformed\connect-client-1.1.0\AndroidManifest.xml:30:17-98
+110-->[androidx.health.connect:connect-client:1.1.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\3453f1efe0b64e753d449be468218dbd\transformed\connect-client-1.1.0\AndroidManifest.xml:30:25-95
+111            </intent-filter>
+112        </service>
+113
+114        <provider
+114-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\1d464c9d6afc58060b88df3b4f1557a7\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+115            android:name="androidx.startup.InitializationProvider"
+115-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\1d464c9d6afc58060b88df3b4f1557a7\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+116            android:authorities="com.bettersleep.app.androidx-startup"
+116-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\1d464c9d6afc58060b88df3b4f1557a7\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+117            android:exported="false" >
+117-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\1d464c9d6afc58060b88df3b4f1557a7\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+118            <meta-data
+118-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\1d464c9d6afc58060b88df3b4f1557a7\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+119                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+119-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\1d464c9d6afc58060b88df3b4f1557a7\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+120                android:value="androidx.startup" />
+120-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\1d464c9d6afc58060b88df3b4f1557a7\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+121            <meta-data
+121-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\Atid\.gradle\caches\9.6.0\transforms\5c452d093c0c0e4cc34246edfb55c713\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:29:13-31:52
+122                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+122-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\Atid\.gradle\caches\9.6.0\transforms\5c452d093c0c0e4cc34246edfb55c713\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:30:17-78
+123                android:value="androidx.startup" />
+123-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\Atid\.gradle\caches\9.6.0\transforms\5c452d093c0c0e4cc34246edfb55c713\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:31:17-49
+124            <meta-data
+124-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+125                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+125-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+126                android:value="androidx.startup" />
+126-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+127        </provider>
+128
+129        <service
+129-->[androidx.room:room-runtime:2.6.1] C:\Users\Atid\.gradle\caches\9.6.0\transforms\9b603699eb024870f8c38d5b7cc85e3d\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+130            android:name="androidx.room.MultiInstanceInvalidationService"
+130-->[androidx.room:room-runtime:2.6.1] C:\Users\Atid\.gradle\caches\9.6.0\transforms\9b603699eb024870f8c38d5b7cc85e3d\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+131            android:directBootAware="true"
+131-->[androidx.room:room-runtime:2.6.1] C:\Users\Atid\.gradle\caches\9.6.0\transforms\9b603699eb024870f8c38d5b7cc85e3d\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+132            android:exported="false" />
+132-->[androidx.room:room-runtime:2.6.1] C:\Users\Atid\.gradle\caches\9.6.0\transforms\9b603699eb024870f8c38d5b7cc85e3d\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
 133
-134</manifest>
+134        <receiver
+134-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+135            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+135-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+136            android:directBootAware="false"
+136-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+137            android:enabled="true"
+137-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+138            android:exported="true"
+138-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+139            android:permission="android.permission.DUMP" >
+139-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+140            <intent-filter>
+140-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+141                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+141-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+141-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+142            </intent-filter>
+143            <intent-filter>
+143-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+144                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+144-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+144-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+145            </intent-filter>
+146            <intent-filter>
+146-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+147                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+147-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+147-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+148            </intent-filter>
+149            <intent-filter>
+149-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+150                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+150-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+150-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Atid\.gradle\caches\9.6.0\transforms\bc88fe068f2264ac3846d3c78983fe8b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+151            </intent-filter>
+152        </receiver>
+153    </application>
+154
+155</manifest>

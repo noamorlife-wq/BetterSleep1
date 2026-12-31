@@ -6,6 +6,7 @@ import android.util.Base64;
 
 import com.bettersleep.app.database.BetterSleepDatabase;
 import com.bettersleep.app.database.entity.UserEntity;
+import com.bettersleep.app.utils.InputValidator;
 
 import java.nio.charset.StandardCharsets;
 import java.security.MessageDigest;
@@ -28,10 +29,18 @@ public final class UserRepository {
     }
 
     public boolean emailExists(String email) {
+        if (!InputValidator.isValidEmail(email)) return false;
         return db.userDao().findByEmail(normalizeEmail(email)) != null;
     }
 
     public long registerUser(String fullName, String email, char[] password) {
+        if (!InputValidator.isValidFullName(fullName)
+                || !InputValidator.isValidEmail(email)
+                || !InputValidator.isValidRegistrationPassword(new String(password))) {
+            Arrays.fill(password, '\0');
+            return -1L;
+        }
+
         byte[] saltBytes = new byte[SALT_BYTES];
         new SecureRandom().nextBytes(saltBytes);
         String salt = Base64.encodeToString(saltBytes, Base64.NO_WRAP);
@@ -52,6 +61,11 @@ public final class UserRepository {
     }
 
     public User loginUser(String email, char[] password) {
+        if (!InputValidator.isValidEmail(email) || !InputValidator.isValidLoginPassword(new String(password))) {
+            Arrays.fill(password, '\0');
+            return null;
+        }
+
         try {
             UserEntity entity = db.userDao().findByEmail(normalizeEmail(email));
             if (entity == null) return null;
